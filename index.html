@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" dir="ltr" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<script>try{if(localStorage.getItem("sanadstack_theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
+<script>try{if(localStorage.getItem("sanadstack_theme")==="light")document.documentElement.setAttribute("data-theme","light");if(localStorage.getItem("sanadstack_lang")==="ar"){document.documentElement.setAttribute("lang","ar");document.documentElement.setAttribute("dir","rtl")}}catch(e){}</script>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PGRlZnM+PG1hc2sgaWQ9Im0iIG1hc2tVbml0cz0idXNlclNwYWNlT25Vc2UiIHg9IjAiIHk9IjAiIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCI+PHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzkiIGN5PSI5IiByPSI1LjYiIGZpbGw9IiMwMDAiLz48Y2lyY2xlIGN4PSI5IiBjeT0iMzkiIHI9IjUuNiIgZmlsbD0iIzAwMCIvPjwvbWFzaz48L2RlZnM+PHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMTAiIGZpbGw9IiMwOTBEMTYiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0LjggNC44KSBzY2FsZSguOCkiPjxnIGZpbGw9IiNGRkZGRkYiIG1hc2s9InVybCgjbSkiPjxyZWN0IHg9IjgiIHk9IjYiIHdpZHRoPSIzNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iOCIgeT0iNiIgd2lkdGg9IjYiIGhlaWdodD0iMjEiLz48cmVjdCB4PSIzNCIgeT0iMjEiIHdpZHRoPSI2IiBoZWlnaHQ9IjIxIi8+PHJlY3QgeD0iNCIgeT0iMzYiIHdpZHRoPSIzNiIgaGVpZ2h0PSI2Ii8+PC9nPjxyZWN0IHg9IjgiIHk9IjIxIiB3aWR0aD0iMzIiIGhlaWdodD0iNiIgZmlsbD0iIzEwQjk4MSIvPjxjaXJjbGUgY3g9IjM5IiBjeT0iOSIgcj0iMi43IiBmaWxsPSIjMTBCOTgxIi8+PGNpcmNsZSBjeD0iOSIgY3k9IjM5IiByPSIyLjciIGZpbGw9IiMxMEI5ODEiLz48L2c+PC9zdmc+">
 <title>SanadStack: Custom AI systems and workflow automation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#090D16;--surface:#0B132B;--card:#111827;--line:#1E293B;--text:#F8FAFC;--muted:#94A3B8;--accent:#10B981;--accent-h:#34d399;--cyan:#06B6D4;--accent-ink:#03140E;--logo-main:#FFFFFF;--grid:rgba(30,41,59,.55);--glow:rgba(16,185,129,.13);
 --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;--display:var(--sans);--body:var(--sans);
@@ -109,8 +109,8 @@ h2.sec{font-size:clamp(28px,3.4vw,40px);max-width:18em}
 .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.6s ease-in-out infinite}
 @keyframes pulse{0%,100%{opacity:.25;transform:scale(.75)}50%{opacity:1;transform:scale(1.15)}}
 .steps{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);counter-reset:s}
-.steps li{counter-increment:s;padding:20px 22px 0 0;border-top:2px solid var(--line);position:relative}
-.steps li::before{content:"0" counter(s);position:absolute;top:-2px;left:0;width:44px;border-top:2px solid var(--accent);padding-top:20px;font:700 13px var(--mono);color:var(--accent)}
+.steps li{counter-increment:s;padding:20px 0 0;padding-inline-end:22px;border-top:2px solid var(--line);position:relative}
+.steps li::before{content:"0" counter(s);position:absolute;top:-2px;inset-inline-start:0;width:44px;border-top:2px solid var(--accent);padding-top:20px;font:700 13px var(--mono);color:var(--accent)}
 .steps li h3{font-size:18px;margin:22px 0 8px}.steps li p{color:var(--muted);font-size:14px}
 .about{display:flex;gap:28px;align-items:flex-start;flex-wrap:wrap}
 .avatar{position:relative;width:80px;height:80px;border-radius:50%;border:2px solid rgba(16,185,129,.6);background:rgba(16,185,129,.08);display:grid;place-items:center;overflow:hidden;flex:none}
@@ -122,41 +122,41 @@ h2.sec{font-size:clamp(28px,3.4vw,40px);max-width:18em}
 .final h2{font-size:clamp(26px,3vw,36px);max-width:15em}.final .cta{margin-top:0}
 details.faq{border-bottom:1px solid var(--line);padding:18px 0}
 details.faq summary{cursor:pointer;font:600 17px var(--sans);list-style:none}
-details.faq summary::after{content:"+";float:right;color:var(--accent);font-family:var(--mono)}details.faq[open] summary::after{content:"\2212"}
+details.faq summary::after{content:"+";float:inline-end;color:var(--accent);font-family:var(--mono)}details.faq[open] summary::after{content:"\2212"}
 details.faq p{color:var(--muted);margin-top:10px;max-width:46em}
 footer{background:var(--surface);padding:40px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
 .foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
 .foot h4{margin:0 0 10px;font:700 14px var(--sans);color:var(--text)}
-.foot a,.foot button.fl{display:block;color:var(--muted);text-decoration:none;margin-bottom:6px;background:none;border:0;padding:0;font:inherit;cursor:pointer;text-align:left}
+.foot a,.foot button.fl{display:block;color:var(--muted);text-decoration:none;margin-bottom:6px;background:none;border:0;padding:0;font:inherit;cursor:pointer;text-align:start}
 .foot a:hover,.foot button.fl:hover{color:var(--accent-h)}
 .legal{margin-top:32px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center}
 .legal button{background:none;border:0;padding:0;font:inherit;color:var(--muted);text-decoration:underline;cursor:pointer}.legal button:hover{color:var(--accent-h)}
 dialog{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:14px;max-width:560px;width:calc(100% - 32px);padding:28px;max-height:85vh;overflow:auto}
 dialog::backdrop{background:rgba(9,13,22,.8)}
 dialog h2{font-size:24px;margin-bottom:14px}dialog h3{font-size:15px;margin:16px 0 4px}dialog p{color:var(--muted);font-size:15px}
-.x{float:right;background:none;border:0;color:var(--muted);font-size:24px;cursor:pointer;line-height:1}.x:hover{color:var(--text)}
+.x{float:inline-end;background:none;border:0;color:var(--muted);font-size:24px;cursor:pointer;line-height:1}.x:hover{color:var(--text)}
 .f{display:block;margin-bottom:14px;font-size:14px}
 .f input,.f textarea{display:block;width:100%;margin-top:6px;padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit}
 .f input:focus,.f textarea:focus{border-color:var(--accent);outline:none}
 #roiline{margin-bottom:14px;color:var(--text);font:500 13px var(--mono)}
-.ai-t{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:40;display:flex;align-items:center;gap:8px;padding:13px 18px;border-radius:99px;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);font:600 14px var(--sans);cursor:pointer;box-shadow:0 8px 28px rgba(16,185,129,.28)}
+.ai-t{position:fixed;inset-inline-end:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:40;display:flex;align-items:center;gap:8px;padding:13px 18px;border-radius:99px;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);font:600 14px var(--sans);cursor:pointer;box-shadow:0 8px 28px rgba(16,185,129,.28)}
 .ai-t:hover{background:var(--accent-h)}.ai-t .dot{width:8px;height:8px;border-radius:50%;background:var(--accent-ink)}
-.ai{position:fixed;right:20px;bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:40;width:380px;max-width:calc(100vw - 32px);height:540px;max-height:calc(100vh - 140px);display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 48px rgba(0,0,0,.55);overflow:hidden}
+.ai{position:fixed;inset-inline-end:20px;bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:40;width:380px;max-width:calc(100vw - 32px);height:540px;max-height:calc(100vh - 140px);display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 48px rgba(0,0,0,.55);overflow:hidden}
 .ai-h{display:flex;justify-content:space-between;align-items:flex-start;padding:14px 16px;border-bottom:1px solid var(--line);background:var(--surface);font:700 15px var(--sans)}
 .ai-h small{display:block;font:400 12px var(--sans);color:var(--muted)}.ai-h .x{float:none}
 .ai-m{flex:1;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
 .msg{max-width:90%;padding:10px 13px;border-radius:12px;font-size:14px;line-height:1.55;border:1px solid var(--line)}
 .msg.bot{align-self:flex-start;background:var(--surface)}.msg.me{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
-.msg p{margin:0 0 8px}.msg p:last-child{margin:0}.msg ul{margin:0 0 8px;padding-left:18px}.msg a{color:var(--accent-h)}
+.msg p{margin:0 0 8px}.msg p:last-child{margin:0}.msg ul{margin:0 0 8px;padding-inline-start:18px}.msg a{color:var(--accent-h)}
 .msg code{font:12px var(--mono);background:var(--bg);padding:1px 5px;border-radius:4px}
 .msg .note{font-size:12px;color:var(--muted)}
 .msg a.cta-chat{display:block;margin-top:10px;padding:9px 12px;border:1px solid var(--accent);border-radius:8px;text-decoration:none;font-size:13px;text-align:center;color:var(--accent-h)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;padding:0 16px 12px}
-.chips button{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:99px;padding:7px 12px;font:400 12px var(--sans);cursor:pointer;text-align:left}
+.chips button{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:99px;padding:7px 12px;font:400 12px var(--sans);cursor:pointer;text-align:start}
 .chips button:hover{border-color:var(--accent)}
 .ai-f{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
 .ai-f input{flex:1;min-width:0;padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:14px}
-.typing span{display:inline-block;width:6px;height:6px;margin-right:4px;border-radius:50%;background:var(--muted);animation:bl 1s infinite}
+.typing span{display:inline-block;width:6px;height:6px;margin-inline-end:4px;border-radius:50%;background:var(--muted);animation:bl 1s infinite}
 .typing span:nth-child(2){animation-delay:.15s}.typing span:nth-child(3){animation-delay:.3s}
 @keyframes bl{0%,60%,100%{opacity:.3}30%{opacity:1}}
 @media (max-width:980px){.navlinks{display:none}}
@@ -174,7 +174,7 @@ section{padding:64px 0}.final{padding:28px}
 .pnode,.pout .pnode{height:auto;min-height:62px;padding:12px 14px}
 .pcore{height:auto;min-height:210px;padding:26px 20px}
 .pv{display:block;width:2px;height:30px;margin:14px auto;background-image:repeating-linear-gradient(to bottom,var(--cyan) 0 5px,transparent 5px 12px);animation:pvflow 1.1s linear infinite}}
-@media (max-width:520px){.steps{grid-template-columns:1fr}.ai{right:12px;left:12px;width:auto;max-width:none}
+@media (max-width:520px){.steps{grid-template-columns:1fr}.ai{inset-inline:12px;width:auto;max-width:none}
 .nav{gap:10px}.logo{gap:8px}.logo svg{width:30px;height:30px}.wm{font-size:17px}
 .navr{gap:8px}.tg{width:34px;height:34px}.navr .btn.sm{padding:8px 11px;font-size:12.5px}}
 @media (prefers-reduced-motion:no-preference){.hero h1{animation:rise .7s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}}
@@ -200,8 +200,21 @@ html.tt *,html.tt *::before,html.tt *::after{transition:background-color .3s,col
 #brief textarea{resize:vertical;min-height:104px;line-height:1.5}
 #brief .btn{width:100%;margin-top:4px;padding:14px 22px;border-radius:10px}
 #brief .after{color:var(--muted);font-size:12.5px;margin:10px 0 0;text-align:center}
+/* ---- bilingual additions ---- */
+html[lang="ar"]{--sans:"IBM Plex Sans Arabic","Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono","IBM Plex Sans Arabic",ui-monospace,SFMono-Regular,Menlo,monospace}
+html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="ar"] .wm,html[lang="ar"] #brief label.f,html[lang="ar"] .ptxt b{letter-spacing:0}
+html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3{line-height:1.32}
+html[lang="ar"] .hero p.sub,html[lang="ar"] .lead,html[lang="ar"] .card p,html[lang="ar"] details.faq p{line-height:1.85}
+html[lang="ar"] .pipe-paths{transform:scaleX(-1)}
+html[lang="ar"] .wm{direction:ltr}
+.tg.lang{font:700 12px var(--mono);letter-spacing:.03em}
+html[lang="ar"] .tg.lang{letter-spacing:0}
+[dir="ltr"]{unicode-bidi:isolate}
+@media (max-width:520px){.navr{gap:6px}.tg{width:32px;height:32px}.navr .btn.sm{padding:8px 9px;font-size:12px}.wm{font-size:16px}}
+@media (min-width:341px) and (max-width:520px){.navr .btn.sm{white-space:nowrap}}
+@media (max-width:340px){.wm{font-size:15px}.logo svg{width:26px;height:26px}.navr .btn.sm{padding:7px 8px;font-size:11.5px;max-width:80px}}
+
 </style>
-<!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -219,6 +232,7 @@ src="https://www.facebook.com/tr?id=1886843482472638&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
 </head>
+
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <radialGradient id="pg"><stop offset="0" stop-color="#10B981" stop-opacity=".95"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient>
@@ -226,43 +240,43 @@ src="https://www.facebook.com/tr?id=1886843482472638&ev=PageView&noscript=1"
 <symbol id="sslogo" viewBox="0 0 48 48"><g fill="currentColor" mask="url(#lgm)"><rect x="8" y="6" width="36" height="6"/><rect x="8" y="6" width="6" height="21"/><rect x="34" y="21" width="6" height="21"/><rect x="4" y="36" width="36" height="6"/></g><rect x="8" y="21" width="32" height="6" fill="#10B981"/><circle cx="39" cy="9" r="2.7" fill="#10B981"/><circle cx="9" cy="39" r="2.7" fill="#10B981"/></symbol>
 </defs></svg>
 <div class="grid-bg" aria-hidden="true"></div>
-<div class="bar"><div class="wrap"><nav class="nav" aria-label="Main">
+<div class="bar"><div class="wrap"><nav class="nav" aria-label="Main" data-i18n-aria="nav.label">
 <a class="logo" href="#top" aria-label="SanadStack"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#sslogo"/></svg><span class="wm"><span class="wm-a">Sanad</span><span class="wm-b">Stack</span></span></a>
-<div class="navlinks"><a href="#services">Services</a><a href="#calc">ROI Calculator</a><a href="#work">Example Builds</a><a href="#process">How We Work</a><a href="#faq">FAQ</a></div>
-<div class="navr"><button class="tg" id="theme" type="button" aria-label="Switch to light mode" aria-pressed="false"><svg class="ico-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="ico-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><a class="btn sm" href="/audit/" target="_blank" rel="noopener">Book Free Audit</a></div>
+<div class="navlinks"><a href="#services" data-i18n="nav.services">Services</a><a href="#calc" data-i18n="nav.calc">ROI Calculator</a><a href="#work" data-i18n="nav.work">Example Builds</a><a href="#process" data-i18n="nav.process">How We Work</a><a href="#faq" data-i18n="nav.faq">FAQ</a></div>
+<div class="navr"><button class="tg lang" id="lang" type="button" aria-label="Switch to Arabic" aria-pressed="false"><span id="lang-lbl">AR</span></button><button class="tg" id="theme" type="button" aria-label="Switch to light mode" aria-pressed="false"><svg class="ico-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="ico-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><a class="btn sm" href="/audit/" target="_blank" rel="noopener" data-i18n="nav.book">Book Free Audit</a></div>
 </nav></div></div>
 
 <div class="wrap">
 <header class="hero" id="top">
 <div>
-<h1>Eliminate manual operations with custom AI systems and autonomous workflows</h1>
-<p class="sub">We build AI assistants, integrations and automations that take repetitive work off your team, so they spend their hours on decisions instead of data entry.</p>
+<h1 data-i18n="hero.h1">Eliminate manual operations with custom AI systems and autonomous workflows</h1>
+<p class="sub" data-i18n="hero.sub">We build AI assistants, integrations and automations that take repetitive work off your team, so they spend their hours on decisions instead of data entry.</p>
 <div class="cta">
-<a class="btn" href="/audit/" target="_blank" rel="noopener">Book a free 30-minute automation audit</a>
-<a class="btn ghost" href="https://wa.me/201211135075" target="_blank" rel="noopener">Chat on WhatsApp</a>
-<button class="link" type="button" data-open="brief">Send an inquiry</button>
+<a class="btn" href="/audit/" target="_blank" rel="noopener" data-i18n="hero.cta">Book a free 30-minute automation audit</a>
+<a class="btn ghost" href="https://wa.me/201211135075" target="_blank" rel="noopener" data-i18n="hero.wa">Chat on WhatsApp</a>
+<button class="link" type="button" data-open="brief" data-i18n="hero.inquiry">Send an inquiry</button>
 </div>
 </div>
 <div class="calc" id="calc" role="group" aria-labelledby="calc-title">
-<h2 id="calc-title">What does manual work cost you?</h2>
-<p class="hint">Change the numbers to match your team.</p>
-<div class="cur" role="group" aria-label="Currency"><button type="button" data-c="USD" aria-pressed="true">USD</button><button type="button" data-c="AED" aria-pressed="false">AED</button><button type="button" data-c="SAR" aria-pressed="false">SAR</button><button type="button" data-c="EGP" aria-pressed="false">EGP</button></div>
-<div class="field"><label for="emp">People doing manual work</label><input id="emp" type="number" min="1" max="1000" value="10"></div>
-<div class="field"><label for="hrs">Manual hours per person, per day</label><input id="hrs" type="number" min="0" max="12" step="0.5" value="3"></div>
-<div class="field"><label for="rate">Average cost per hour (<span id="cc">USD</span>)</label><input id="rate" type="number" min="1" value="15"></div>
-<div class="range"><label for="pct"><span>Share we could automate</span><span id="pctv">80%</span></label><input id="pct" type="range" min="10" max="95" step="5" value="80"></div>
+<h2 id="calc-title" data-i18n="calc.title">What does manual work cost you?</h2>
+<p class="hint" data-i18n="calc.hint">Change the numbers to match your team.</p>
+<div class="cur" role="group" aria-label="Currency" data-i18n-aria="calc.currency"><button type="button" data-c="USD" aria-pressed="true">USD</button><button type="button" data-c="AED" aria-pressed="false">AED</button><button type="button" data-c="SAR" aria-pressed="false">SAR</button><button type="button" data-c="EGP" aria-pressed="false">EGP</button></div>
+<div class="field"><label for="emp" data-i18n="calc.emp">People doing manual work</label><input id="emp" type="number" min="1" max="1000" value="10"></div>
+<div class="field"><label for="hrs" data-i18n="calc.hrs">Manual hours per person, per day</label><input id="hrs" type="number" min="0" max="12" step="0.5" value="3"></div>
+<div class="field"><label for="rate"><span data-i18n="calc.rate">Average cost per hour</span> (<span id="cc" dir="ltr">USD</span>)</label><input id="rate" type="number" min="1" value="15"></div>
+<div class="range"><label for="pct"><span data-i18n="calc.pct">Share we could automate</span><span id="pctv" dir="ltr">80%</span></label><input id="pct" type="range" min="10" max="95" step="5" value="80"></div>
 <div class="out" aria-live="polite">
-<div>Manual work costs you</div>
-<div class="big" id="cost">$9,000 / month</div>
-<div class="row"><span>Possible monthly saving</span><strong id="save">$7,200</strong></div>
-<div class="row"><span>Possible yearly saving</span><strong id="year">$86,400</strong></div>
-<button class="btn" type="button" data-open="brief" style="width:100%">Audit these workflows &rarr;</button>
-<small>Assumes 20 working days per month. The automatable share is an estimate; the audit measures the real figure for your workflows. Approximate rates: <span id="rn"></span>.</small>
+<div data-i18n="calc.costLabel">Manual work costs you</div>
+<div class="big" id="cost"><span dir="ltr">$9,000</span> / month</div>
+<div class="row"><span data-i18n="calc.saveMonth">Possible monthly saving</span><strong id="save"><span dir="ltr">$7,200</span></strong></div>
+<div class="row"><span data-i18n="calc.saveYear">Possible yearly saving</span><strong id="year"><span dir="ltr">$86,400</span></strong></div>
+<button class="btn" type="button" data-open="brief" style="width:100%" data-i18n-html="calc.auditBtn">Audit these workflows &rarr;</button>
+<small><span data-i18n="calc.note">Assumes 20 working days per month. The automatable share is an estimate; the audit measures the real figure for your workflows. Approximate rates:</span> <span id="rn" dir="ltr"></span>.</small>
 </div>
 </div>
 </header>
 <div class="hero-diagram">
-<div class="pipe" role="img" aria-label="System pipeline: WhatsApp and leads, ERP and CRM, PDFs and SOPs, and emails and APIs feed the SanadStack AI core, which outputs qualified CRM deals, instant quotes and invoices, and zero manual operations.">
+<div class="pipe" role="img" aria-label="System pipeline: WhatsApp and leads, ERP and CRM, PDFs and SOPs, and emails and APIs feed the SanadStack AI core, which outputs qualified CRM deals, instant quotes and invoices, and zero manual operations." data-i18n-aria="pipe.alt">
 <svg class="pipe-paths" viewBox="0 0 1000 460" preserveAspectRatio="none" aria-hidden="true" focusable="false">
 <path class="dash" vector-effect="non-scaling-stroke" d="M210 74C296 74 322 190 380 206"/>
 <path class="dash" vector-effect="non-scaling-stroke" d="M210 178C288 178 316 212 380 222"/>
@@ -273,10 +287,10 @@ src="https://www.facebook.com/tr?id=1886843482472638&ev=PageView&noscript=1"
 <path class="dash out" vector-effect="non-scaling-stroke" d="M620 255C694 255 716 364 790 364"/>
 </svg>
 <div class="pcol pin">
-<div class="pnode"><span class="pnum">01</span><span class="ptxt"><b>WhatsApp &amp; Leads</b><small>Chats and inbound forms</small></span></div>
-<div class="pnode"><span class="pnum">02</span><span class="ptxt"><b>ERP &amp; CRM</b><small>Records and pipelines</small></span></div>
-<div class="pnode"><span class="pnum">03</span><span class="ptxt"><b>PDFs &amp; SOPs</b><small>Contracts and procedures</small></span></div>
-<div class="pnode"><span class="pnum">04</span><span class="ptxt"><b>Emails &amp; APIs</b><small>Inboxes and webhooks</small></span></div>
+<div class="pnode"><span class="pnum">01</span><span class="ptxt"><b data-i18n="pipe.in1">WhatsApp &amp; Leads</b><small data-i18n="pipe.in1s">Chats and inbound forms</small></span></div>
+<div class="pnode"><span class="pnum">02</span><span class="ptxt"><b data-i18n="pipe.in2">ERP &amp; CRM</b><small data-i18n="pipe.in2s">Records and pipelines</small></span></div>
+<div class="pnode"><span class="pnum">03</span><span class="ptxt"><b data-i18n="pipe.in3">PDFs &amp; SOPs</b><small data-i18n="pipe.in3s">Contracts and procedures</small></span></div>
+<div class="pnode"><span class="pnum">04</span><span class="ptxt"><b data-i18n="pipe.in4">Emails &amp; APIs</b><small data-i18n="pipe.in4s">Inboxes and webhooks</small></span></div>
 </div>
 <div class="pspacer" aria-hidden="true"></div>
 <div class="pv" aria-hidden="true"></div>
@@ -290,169 +304,472 @@ src="https://www.facebook.com/tr?id=1886843482472638&ev=PageView&noscript=1"
 <div class="pspacer" aria-hidden="true"></div>
 <div class="pv" aria-hidden="true"></div>
 <div class="pcol pout">
-<div class="pnode"><span class="pdot" aria-hidden="true"></span><span class="ptxt"><b>Qualified CRM Deals</b><small>Scored and routed</small></span></div>
-<div class="pnode"><span class="pdot" aria-hidden="true"></span><span class="ptxt"><b>Instant Quotes &amp; Invoices</b><small>Generated, sent, logged</small></span></div>
-<div class="pnode"><span class="pdot" aria-hidden="true"></span><span class="ptxt"><b>Zero Manual Ops</b><small>No copy-paste between tools</small></span></div>
+<div class="pnode"><span class="pdot" aria-hidden="true"></span><span class="ptxt"><b data-i18n="pipe.out1">Qualified CRM Deals</b><small data-i18n="pipe.out1s">Scored and routed</small></span></div>
+<div class="pnode"><span class="pdot" aria-hidden="true"></span><span class="ptxt"><b data-i18n="pipe.out2">Instant Quotes &amp; Invoices</b><small data-i18n="pipe.out2s">Generated, sent, logged</small></span></div>
+<div class="pnode"><span class="pdot" aria-hidden="true"></span><span class="ptxt"><b data-i18n="pipe.out3">Zero Manual Ops</b><small data-i18n="pipe.out3s">No copy-paste between tools</small></span></div>
 </div>
 </div>
 </div>
 </div>
 
-<div class="tools"><div class="wrap"><span>Built with and integrates with:</span><b>OpenAI</b><b>n8n</b><b>FastAPI</b><b>PostgreSQL</b><b>Odoo</b><b>WhatsApp Business API</b></div></div>
-<div class="stats"><div class="wrap"><div class="stat"><b>30 min</b><span>Free audit call</span></div><div class="stat"><b>1&ndash;2 weeks</b><span>AI readiness audit</span></div><div class="stat"><b>4</b><span>Service lines</span></div><div class="stat"><b>4 steps</b><span>From audit to support</span></div></div></div>
+<div class="tools"><div class="wrap"><span data-i18n="tools.lead">Built with and integrates with:</span><b>OpenAI</b><b>n8n</b><b>FastAPI</b><b>PostgreSQL</b><b>Odoo</b><b>WhatsApp Business API</b></div></div>
+<div class="stats"><div class="wrap"><div class="stat"><b data-i18n="stat1v">30 min</b><span data-i18n="stat1l">Free audit call</span></div><div class="stat"><b data-i18n="stat2v">1&ndash;2 weeks</b><span data-i18n="stat2l">AI readiness audit</span></div><div class="stat"><b data-i18n="stat3v">4</b><span data-i18n="stat3l">Service lines</span></div><div class="stat"><b data-i18n="stat4v">4 steps</b><span data-i18n="stat4l">From audit to support</span></div></div></div>
 
 <section id="services"><div class="wrap">
-<h2 class="sec">Services built around the problem, not the tool</h2>
+<h2 class="sec" data-i18n="svc.h2">Services built around the problem, not the tool</h2>
 <div class="grid g2">
-<div class="card"><div class="tags"><span class="tag">Agentic RAG</span><span class="tag">Vector DB</span><span class="tag">FastAPI</span></div><h3>Enterprise Knowledge &amp; Agentic RAG Systems</h3><p>Turn internal PDFs, SOPs, RFPs and SQL databases into a zero-hallucination AI assistant with hybrid vector search and verifiable source citations.</p></div>
-<div class="card"><div class="tags"><span class="tag">n8n</span><span class="tag">WhatsApp API</span><span class="tag">Webhooks</span></div><h3>Autonomous End-to-End Workflow Pipelines</h3><p>Connect WhatsApp Business API, CRM, ERP and accounting tools so lead qualification, quoting, invoicing and reporting run in under 3 seconds with zero manual data entry.</p></div>
-<div class="card"><div class="tags"><span class="tag">Computer Vision</span><span class="tag">Full-Stack AI</span><span class="tag">Docker</span></div><h3>Custom AI Tools, Computer Vision &amp; Dashboards</h3><p>Build production-ready internal web apps, executive KPI portals, and applied computer vision or predictive ML APIs deployed on Dockerized backends you own outright.</p></div>
-<div class="card"><div class="tags"><span class="tag">System Blueprint</span><span class="tag">ROI Mapping</span><span class="tag">Zero Lock-in</span></div><h3>Technical Architecture &amp; High-ROI Automation Audit</h3><p>A hands-on diagnostic mapping your highest-cost operational bottlenecks, API integration points, and exact payback timeline with a complete blueprint before you commit to a full build.</p></div>
+<div class="card"><div class="tags"><span class="tag">Agentic RAG</span><span class="tag" data-i18n="tag.vectordb">Vector DB</span><span class="tag">FastAPI</span></div><h3 data-i18n="svc1.h3">Enterprise Knowledge &amp; Agentic RAG Systems</h3><p data-i18n="svc1.p">Turn internal PDFs, SOPs, RFPs and SQL databases into a zero-hallucination AI assistant with hybrid vector search and verifiable source citations.</p></div>
+<div class="card"><div class="tags"><span class="tag">n8n</span><span class="tag">WhatsApp API</span><span class="tag" data-i18n="tag.webhooks">Webhooks</span></div><h3 data-i18n="svc2.h3">Autonomous End-to-End Workflow Pipelines</h3><p data-i18n="svc2.p">Connect WhatsApp Business API, CRM, ERP and accounting tools so lead qualification, quoting, invoicing and reporting run in under 3 seconds with zero manual data entry.</p></div>
+<div class="card"><div class="tags"><span class="tag" data-i18n="tag.cv">Computer Vision</span><span class="tag" data-i18n="tag.fullstack">Full-Stack AI</span><span class="tag">Docker</span></div><h3 data-i18n="svc3.h3">Custom AI Tools, Computer Vision &amp; Dashboards</h3><p data-i18n="svc3.p">Build production-ready internal web apps, executive KPI portals, and applied computer vision or predictive ML APIs deployed on Dockerized backends you own outright.</p></div>
+<div class="card"><div class="tags"><span class="tag" data-i18n="tag.blueprint">System Blueprint</span><span class="tag" data-i18n="tag.roi">ROI Mapping</span><span class="tag" data-i18n="tag.lockin">Zero Lock-in</span></div><h3 data-i18n="svc4.h3">Technical Architecture &amp; High-ROI Automation Audit</h3><p data-i18n="svc4.p">A hands-on diagnostic mapping your highest-cost operational bottlenecks, API integration points, and exact payback timeline with a complete blueprint before you commit to a full build.</p></div>
 </div></div></section>
 
 <section id="work" style="padding-top:0"><div class="wrap">
-<h2 class="sec">Example builds</h2>
-<p class="lead">Production systems built by our founding engineer, each with the problem, the architecture and the impact.</p>
+<h2 class="sec" data-i18n="work.h2">Example builds</h2>
+<p class="lead" data-i18n="work.lead">Production systems built by our founding engineer, each with the problem, the architecture and the impact.</p>
 <div class="grid g2">
-<article class="card case"><span class="tag">Agentic RAG</span><h3>Agentic RAG Knowledge &amp; Document Intelligence System</h3><p class="sub">Answers from your own documents, with the source cited</p>
-<div class="flow" aria-label="Architecture pipeline"><div class="fn"><i>01</i><span>Multi-format docs</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>02</i><span>Semantic chunking (LangChain)</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>03</i><span>Hybrid vector retrieval</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>04</i><span>Pydantic-validated agentic reasoning + source citations</span></div></div>
-<dl><dt>Problem</dt><dd>Enterprise teams struggle to get accurate, verifiable answers across fragmented internal SOPs, PDFs and policy documents without LLM hallucinations.</dd><dt>Built with</dt><dd>FastAPI, Pydantic, LangChain, LLM APIs</dd><dt>Impact</dt><dd>Instant, citation-backed answers with strict schema validation, so every claim can be traced to its source.</dd></dl>
-<button class="btn ghost sm" type="button" data-open="brief" data-topic="Agentic RAG Knowledge &amp; Document Intelligence System">Build something similar &rarr;</button></article>
-<article class="card case"><span class="tag">Document Automation</span><h3>Docu-Flow AI: Evidence-Grounded RFP &amp; Technical Proposal Engine</h3><p class="sub">Reads an RFP and drafts the response, clause by clause</p>
-<div class="flow" aria-label="Architecture pipeline"><div class="fn"><i>01</i><span>RFP PDF upload</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>02</i><span>Clause and requirement extraction</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>03</i><span>RAG knowledge retrieval</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>04</i><span>Evidence-grounded draft + compliance matrix</span></div></div>
-<dl><dt>Problem</dt><dd>Sales and engineering teams spend days manually reading lengthy RFPs, extracting compliance requirements and drafting technical proposals.</dd><dt>Built with</dt><dd>n8n, Agentic RAG, LLMs</dd><dt>Impact</dt><dd>Cuts proposal drafting time from days to under 30 minutes while linking every response directly to RFP clauses.</dd></dl>
-<button class="btn ghost sm" type="button" data-open="brief" data-topic="Docu-Flow AI: Evidence-Grounded RFP &amp; Technical Proposal Engine">Build something similar &rarr;</button></article>
-<article class="card case"><span class="tag">Workflow Automation</span><h3>MailFlow AI: RAG-Powered Inbox Triage &amp; Auto-Drafting Platform</h3><p class="sub">Sorts inbound mail and drafts replies, with a human approving the send</p>
-<div class="flow" aria-label="Architecture pipeline"><div class="fn"><i>01</i><span>Incoming email trigger</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>02</i><span>Intent and urgency classifier</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>03</i><span>Company knowledge RAG search</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>04</i><span>Context-aware draft + CRM sync</span></div></div>
-<dl><dt>Problem</dt><dd>High volumes of inbound client inquiries and quote requests create slow response times and inconsistent answers across support and sales inboxes.</dd><dt>Built with</dt><dd>FastAPI, RAG, n8n</dd><dt>Impact</dt><dd>Automates over 80% of routine email triage and response drafting while keeping human-in-the-loop approval before sending.</dd></dl>
-<button class="btn ghost sm" type="button" data-open="brief" data-topic="MailFlow AI: RAG-Powered Inbox Triage &amp; Auto-Drafting Platform">Build something similar &rarr;</button></article>
-<article class="card case"><span class="tag">Computer Vision</span><h3>Multi-Modal Computer Vision &amp; Automated Triage Engine</h3><p class="sub">Classifies images, scores risk, recommends the next step</p>
-<div class="flow" aria-label="Architecture pipeline"><div class="fn"><i>01</i><span>Image upload + OpenCV preprocessing</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>02</i><span>Fine-tuned CNN classifier (MobileNetV2)</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>03</i><span>Structured risk scoring model</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>04</i><span>RAG guideline Q&amp;A</span></div></div>
-<dl><dt>Problem</dt><dd>Operations and domain specialists lose hours manually inspecting images, classifying visual inputs and cross-referencing structured records against technical guidelines.</dd><dt>Built with</dt><dd>PyTorch / TensorFlow, OpenCV, FastAPI, RAG</dd><dt>Impact</dt><dd>Combines real-time visual classification with structured predictive scoring and evidence-grounded recommendations in a single API-driven web app.</dd></dl>
-<button class="btn ghost sm" type="button" data-open="brief" data-topic="Multi-Modal Computer Vision &amp; Automated Triage Engine">Build something similar &rarr;</button></article>
+<article class="card case"><span class="tag">Agentic RAG</span><h3 data-i18n="c1.h3">Agentic RAG Knowledge &amp; Document Intelligence System</h3><p class="sub" data-i18n="c1.sub">Answers from your own documents, with the source cited</p>
+<div class="flow" aria-label="Architecture pipeline" data-i18n-aria="flow.alt"><div class="fn"><i>01</i><span data-i18n="c1.f1">Multi-format docs</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>02</i><span data-i18n="c1.f2">Semantic chunking (LangChain)</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>03</i><span data-i18n="c1.f3">Hybrid vector retrieval</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>04</i><span data-i18n="c1.f4">Pydantic-validated agentic reasoning + source citations</span></div></div>
+<dl><dt data-i18n="dl.problem">Problem</dt><dd data-i18n="c1.problem">Enterprise teams struggle to get accurate, verifiable answers across fragmented internal SOPs, PDFs and policy documents without LLM hallucinations.</dd><dt data-i18n="dl.built">Built with</dt><dd>FastAPI, Pydantic, LangChain, LLM APIs</dd><dt data-i18n="dl.impact">Impact</dt><dd data-i18n="c1.impact">Instant, citation-backed answers with strict schema validation, so every claim can be traced to its source.</dd></dl>
+<button class="btn ghost sm" type="button" data-open="brief" data-topic="Agentic RAG Knowledge &amp; Document Intelligence System" data-topic-ar="نظام المعرفة وذكاء المستندات القائم على Agentic RAG" data-i18n-html="cta.similar">Build something similar &rarr;</button></article>
+<article class="card case"><span class="tag" data-i18n="tag.doca">Document Automation</span><h3 data-i18n="c2.h3">Docu-Flow AI: Evidence-Grounded RFP &amp; Technical Proposal Engine</h3><p class="sub" data-i18n="c2.sub">Reads an RFP and drafts the response, clause by clause</p>
+<div class="flow" aria-label="Architecture pipeline" data-i18n-aria="flow.alt"><div class="fn"><i>01</i><span data-i18n="c2.f1">RFP PDF upload</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>02</i><span data-i18n="c2.f2">Clause and requirement extraction</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>03</i><span data-i18n="c2.f3">RAG knowledge retrieval</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>04</i><span data-i18n="c2.f4">Evidence-grounded draft + compliance matrix</span></div></div>
+<dl><dt data-i18n="dl.problem">Problem</dt><dd data-i18n="c2.problem">Sales and engineering teams spend days manually reading lengthy RFPs, extracting compliance requirements and drafting technical proposals.</dd><dt data-i18n="dl.built">Built with</dt><dd>n8n, Agentic RAG, LLMs</dd><dt data-i18n="dl.impact">Impact</dt><dd data-i18n="c2.impact">Cuts proposal drafting time from days to under 30 minutes while linking every response directly to RFP clauses.</dd></dl>
+<button class="btn ghost sm" type="button" data-open="brief" data-topic="Docu-Flow AI: Evidence-Grounded RFP &amp; Technical Proposal Engine" data-topic-ar="Docu-Flow AI: محرّك العروض الفنية والردود على كراسات الشروط المسنود بالأدلة" data-i18n-html="cta.similar">Build something similar &rarr;</button></article>
+<article class="card case"><span class="tag" data-i18n="tag.wfa">Workflow Automation</span><h3 data-i18n="c3.h3">MailFlow AI: RAG-Powered Inbox Triage &amp; Auto-Drafting Platform</h3><p class="sub" data-i18n="c3.sub">Sorts inbound mail and drafts replies, with a human approving the send</p>
+<div class="flow" aria-label="Architecture pipeline" data-i18n-aria="flow.alt"><div class="fn"><i>01</i><span data-i18n="c3.f1">Incoming email trigger</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>02</i><span data-i18n="c3.f2">Intent and urgency classifier</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>03</i><span data-i18n="c3.f3">Company knowledge RAG search</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>04</i><span data-i18n="c3.f4">Context-aware draft + CRM sync</span></div></div>
+<dl><dt data-i18n="dl.problem">Problem</dt><dd data-i18n="c3.problem">High volumes of inbound client inquiries and quote requests create slow response times and inconsistent answers across support and sales inboxes.</dd><dt data-i18n="dl.built">Built with</dt><dd>FastAPI, RAG, n8n</dd><dt data-i18n="dl.impact">Impact</dt><dd data-i18n="c3.impact">Automates over 80% of routine email triage and response drafting while keeping human-in-the-loop approval before sending.</dd></dl>
+<button class="btn ghost sm" type="button" data-open="brief" data-topic="MailFlow AI: RAG-Powered Inbox Triage &amp; Auto-Drafting Platform" data-topic-ar="MailFlow AI: منصّة فرز البريد الوارد وصياغة الردود تلقائيًا بالاعتماد على RAG" data-i18n-html="cta.similar">Build something similar &rarr;</button></article>
+<article class="card case"><span class="tag" data-i18n="tag.cv">Computer Vision</span><h3 data-i18n="c4.h3">Multi-Modal Computer Vision &amp; Automated Triage Engine</h3><p class="sub" data-i18n="c4.sub">Classifies images, scores risk, recommends the next step</p>
+<div class="flow" aria-label="Architecture pipeline" data-i18n-aria="flow.alt"><div class="fn"><i>01</i><span data-i18n="c4.f1">Image upload + OpenCV preprocessing</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>02</i><span data-i18n="c4.f2">Fine-tuned CNN classifier (MobileNetV2)</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>03</i><span data-i18n="c4.f3">Structured risk scoring model</span></div><svg class="fc" viewBox="0 0 24 22" aria-hidden="true"><path class="dash" d="M12 0V22"/><circle class="pulse" cx="12" cy="11" r="7" fill="url(#pg)"/></svg><div class="fn"><i>04</i><span data-i18n="c4.f4">RAG guideline Q&amp;A</span></div></div>
+<dl><dt data-i18n="dl.problem">Problem</dt><dd data-i18n="c4.problem">Operations and domain specialists lose hours manually inspecting images, classifying visual inputs and cross-referencing structured records against technical guidelines.</dd><dt data-i18n="dl.built">Built with</dt><dd>PyTorch / TensorFlow, OpenCV, FastAPI, RAG</dd><dt data-i18n="dl.impact">Impact</dt><dd data-i18n="c4.impact">Combines real-time visual classification with structured predictive scoring and evidence-grounded recommendations in a single API-driven web app.</dd></dl>
+<button class="btn ghost sm" type="button" data-open="brief" data-topic="Multi-Modal Computer Vision &amp; Automated Triage Engine" data-topic-ar="محرّك الرؤية الحاسوبية متعدد الوسائط والفرز الآلي" data-i18n-html="cta.similar">Build something similar &rarr;</button></article>
 </div></div></section>
 
 <section id="process" style="padding-top:0"><div class="wrap">
-<h2 class="sec">How we work</h2>
+<h2 class="sec" data-i18n="proc.h2">How we work</h2>
 <ol class="steps">
-<li><h3>Workflow audit</h3><p>We map your current process and find the work worth automating.</p></li>
-<li><h3>System design</h3><p>You get a clear plan, scope and timeline before we build.</p></li>
-<li><h3>Build and integrate</h3><p>We connect the system to your tools and test it with your real data.</p></li>
-<li><h3>Handover and support</h3><p>Your team is trained, and we stay on for managed support.</p></li>
+<li><h3 data-i18n="proc1.h3">Workflow audit</h3><p data-i18n="proc1.p">We map your current process and find the work worth automating.</p></li>
+<li><h3 data-i18n="proc2.h3">System design</h3><p data-i18n="proc2.p">You get a clear plan, scope and timeline before we build.</p></li>
+<li><h3 data-i18n="proc3.h3">Build and integrate</h3><p data-i18n="proc3.p">We connect the system to your tools and test it with your real data.</p></li>
+<li><h3 data-i18n="proc4.h3">Handover and support</h3><p data-i18n="proc4.p">Your team is trained, and we stay on for managed support.</p></li>
 </ol></div></section>
 
 <section id="why" style="padding-top:0"><div class="wrap">
-<h2 class="sec">Why teams build with SanadStack</h2>
+<h2 class="sec" data-i18n="why.h2">Why teams build with SanadStack</h2>
 <div class="grid g3">
-<div class="card"><h3>Direct engineering access</h3><p>Work directly with the AI systems architects building your stack, with no account manager middlemen.</p></div>
-<div class="card"><h3>Fixed scope, fast ROI</h3><p>Every build starts with a 1&ndash;2 week audit, so you know the payback timeline before committing to full development.</p></div>
-<div class="card"><h3>Zero vendor lock-in</h3><p>Built on open, standard infrastructure (FastAPI, n8n, PostgreSQL) that your team owns completely.</p></div>
+<div class="card"><h3 data-i18n="why1.h3">Direct engineering access</h3><p data-i18n="why1.p">Work directly with the AI systems architects building your stack, with no account manager middlemen.</p></div>
+<div class="card"><h3 data-i18n="why2.h3">Fixed scope, fast ROI</h3><p data-i18n="why2.p">Every build starts with a 1&ndash;2 week audit, so you know the payback timeline before committing to full development.</p></div>
+<div class="card"><h3 data-i18n="why3.h3">Zero vendor lock-in</h3><p data-i18n="why3.p">Built on open, standard infrastructure (FastAPI, n8n, PostgreSQL) that your team owns completely.</p></div>
 </div>
-<div class="card" style="margin-top:20px"><h3>Your data stays yours</h3><p>Your data is not used to train public models. We can deploy on your own infrastructure or an isolated server when you need it, and we give each system only the access it needs.</p></div>
+<div class="card" style="margin-top:20px"><h3 data-i18n="why4.h3">Your data stays yours</h3><p data-i18n="why4.p">Your data is not used to train public models. We can deploy on your own infrastructure or an isolated server when you need it, and we give each system only the access it needs.</p></div>
 </div></section>
 
 <section id="about" style="padding-top:0"><div class="wrap">
 <div class="card about">
 <div class="avatar"><span class="ini" aria-hidden="true">MM</span><img src="data:image/jpeg;base64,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" width="320" height="320" alt="Mohamed Moharam" onerror="this.style.display='none'"></div>
 <div class="about-body">
-<h2 class="sec" style="font-size:clamp(24px,2.6vw,32px)">Built by AI and automation engineers</h2>
-<p class="lead" style="margin-top:12px">SanadStack is led by its founding engineer, who designs and builds your system personally.</p>
+<h2 class="sec" style="font-size:clamp(24px,2.6vw,32px)" data-i18n="about.h2">Built by AI and automation engineers</h2>
+<p class="lead" style="margin-top:12px" data-i18n="about.lead">SanadStack is led by its founding engineer, who designs and builds your system personally.</p>
 <h3 style="margin-top:20px">Mohamed Moharam</h3>
-<div class="role">AI Systems &amp; Automation Engineer</div>
-<p>Based in Egypt, serving MENA and global B2B teams.</p>
-<p style="margin-top:12px"><a id="li" href="#" target="_blank" rel="noopener" hidden>LinkedIn profile &rarr;</a></p>
+<div class="role" data-i18n="about.role">AI Systems &amp; Automation Engineer</div>
+<p data-i18n="about.loc">Based in Egypt, serving MENA and global B2B teams.</p>
+<p style="margin-top:12px"><a id="li" href="#" target="_blank" rel="noopener" hidden data-i18n-html="about.li">LinkedIn profile &rarr;</a></p>
 </div></div></div></section>
 
 <section id="engage" style="padding-top:0"><div class="wrap">
-<h2 class="sec">How engagements work</h2>
+<h2 class="sec" data-i18n="eng.h2">How engagements work</h2>
 <div class="grid g3">
-<div class="card"><span class="tag">Step 1</span><h3>Discovery call</h3><div class="meta">Free &middot; 30 minutes</div><p>A quick assessment of your manual bottlenecks.</p></div>
-<div class="card"><span class="tag">Step 2</span><h3>AI readiness audit</h3><div class="meta">1&ndash;2 weeks &middot; Fixed fee</div><p>Full workflow mapping, ROI model and technical blueprint, credited toward your build.</p></div>
-<div class="card"><span class="tag">Step 3</span><h3>Custom build and managed support</h3><div class="meta">Custom scope</div><p>Production deployment, team handover and ongoing monitoring.</p></div>
+<div class="card"><span class="tag" data-i18n="eng.s1">Step 1</span><h3 data-i18n="eng1.h3">Discovery call</h3><div class="meta" data-i18n="eng1.meta">Free &middot; 30 minutes</div><p data-i18n="eng1.p">A quick assessment of your manual bottlenecks.</p></div>
+<div class="card"><span class="tag" data-i18n="eng.s2">Step 2</span><h3 data-i18n="eng2.h3">AI readiness audit</h3><div class="meta" data-i18n="eng2.meta">1&ndash;2 weeks &middot; Fixed fee</div><p data-i18n="eng2.p">Full workflow mapping, ROI model and technical blueprint, credited toward your build.</p></div>
+<div class="card"><span class="tag" data-i18n="eng.s3">Step 3</span><h3 data-i18n="eng3.h3">Custom build and managed support</h3><div class="meta" data-i18n="eng3.meta">Custom scope</div><p data-i18n="eng3.p">Production deployment, team handover and ongoing monitoring.</p></div>
 </div></div></section>
 
 <section id="faq" style="padding-top:0"><div class="wrap">
-<h2 class="sec">Common questions</h2>
+<h2 class="sec" data-i18n="faq.h2">Common questions</h2>
 <div style="margin-top:32px">
-<details class="faq"><summary>What happens in the free audit?</summary><p>We spend 30 minutes on the manual work your team repeats most, then tell you where automation would pay back fastest. There is no obligation to continue.</p></details>
-<details class="faq"><summary>Is my data used to train public AI models?</summary><p>No. Your data is not used to train public models, and we can deploy on your own infrastructure or an isolated server when you need it.</p></details>
-<details class="faq"><summary>Can you work with the tools we already use?</summary><p>We integrate with tools such as n8n, Odoo, PostgreSQL, WhatsApp Business and OpenAI. The audit confirms what fits your stack.</p></details>
-<details class="faq"><summary>How long does a project take?</summary><p>It depends on scope. The readiness audit takes one to two weeks and ends with a plan and timeline you can approve before we build.</p></details>
+<details class="faq"><summary data-i18n="faq1.q">What happens in the free audit?</summary><p data-i18n="faq1.a">We spend 30 minutes on the manual work your team repeats most, then tell you where automation would pay back fastest. There is no obligation to continue.</p></details>
+<details class="faq"><summary data-i18n="faq2.q">Is my data used to train public AI models?</summary><p data-i18n="faq2.a">No. Your data is not used to train public models, and we can deploy on your own infrastructure or an isolated server when you need it.</p></details>
+<details class="faq"><summary data-i18n="faq3.q">Can you work with the tools we already use?</summary><p data-i18n="faq3.a">We integrate with tools such as n8n, Odoo, PostgreSQL, WhatsApp Business and OpenAI. The audit confirms what fits your stack.</p></details>
+<details class="faq"><summary data-i18n="faq4.q">How long does a project take?</summary><p data-i18n="faq4.a">It depends on scope. The readiness audit takes one to two weeks and ends with a plan and timeline you can approve before we build.</p></details>
 </div></div></section>
 
 <section id="book" style="padding-top:0"><div class="wrap">
-<div class="final"><h2>Find out what we could automate for you</h2>
+<div class="final"><h2 data-i18n="book.h2">Find out what we could automate for you</h2>
 <div class="cta">
-<a class="btn" href="/audit/" target="_blank" rel="noopener">Book a free 30-minute automation audit</a>
-<a class="btn ghost" href="https://wa.me/201211135075" target="_blank" rel="noopener">Or message us on WhatsApp</a>
-<button class="link" type="button" data-open="brief">Send an inquiry</button>
+<a class="btn" href="/audit/" target="_blank" rel="noopener" data-i18n="hero.cta">Book a free 30-minute automation audit</a>
+<a class="btn ghost" href="https://wa.me/201211135075" target="_blank" rel="noopener" data-i18n="book.wa">Or message us on WhatsApp</a>
+<button class="link" type="button" data-open="brief" data-i18n="hero.inquiry">Send an inquiry</button>
 </div></div></div></section>
 
 <footer><div class="wrap">
 <div class="foot">
-<div><a class="logo" href="#top" aria-label="SanadStack"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#sslogo"/></svg><span class="wm"><span class="wm-a">Sanad</span><span class="wm-b">Stack</span></span></a><p style="margin-top:12px">Custom AI systems and autonomous workflows for B2B teams.</p><div style="display:flex;gap:16px;margin-top:14px;flex-wrap:wrap"><a style="margin-bottom:0" href="https://www.linkedin.com/company/sanadstack/" target="_blank" rel="noopener">LinkedIn</a><a style="margin-bottom:0" href="https://www.instagram.com/sanadstack" target="_blank" rel="noopener">Instagram</a><a style="margin-bottom:0" href="https://www.facebook.com/share/1Jiq4TJHBu/" target="_blank" rel="noopener">Facebook</a></div></div>
-<div><h4>Company</h4><a href="#services">Services</a><a href="#work">Example builds</a><a href="#process">How we work</a><a href="#faq">FAQ</a><button class="fl" type="button" data-open="brief">Send a project brief</button></div>
-<div><h4>Contact</h4><a href="mailto:sanadstack@gmail.com">sanadstack@gmail.com</a><a href="https://wa.me/201211135075" target="_blank" rel="noopener">WhatsApp: +20 121 113 5075</a><a href="https://cal.com/sanad-stack-6lkfny/30min" target="_blank" rel="noopener">Book on Cal.com</a></div>
+<div><a class="logo" href="#top" aria-label="SanadStack"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#sslogo"/></svg><span class="wm"><span class="wm-a">Sanad</span><span class="wm-b">Stack</span></span></a><p style="margin-top:12px" data-i18n="foot.tag">Custom AI systems and autonomous workflows for B2B teams.</p><div style="display:flex;gap:16px;margin-top:14px;flex-wrap:wrap"><a style="margin-bottom:0" href="https://www.linkedin.com/company/sanadstack/" target="_blank" rel="noopener">LinkedIn</a><a style="margin-bottom:0" href="https://www.instagram.com/sanadstack" target="_blank" rel="noopener">Instagram</a><a style="margin-bottom:0" href="https://www.facebook.com/share/1Jiq4TJHBu/" target="_blank" rel="noopener">Facebook</a></div></div>
+<div><h4 data-i18n="foot.company">Company</h4><a href="#services" data-i18n="nav.services">Services</a><a href="#work" data-i18n="foot.work">Example builds</a><a href="#process" data-i18n="foot.process">How we work</a><a href="#faq" data-i18n="nav.faq">FAQ</a><button class="fl" type="button" data-open="brief" data-i18n="foot.brief">Send a project brief</button></div>
+<div><h4 data-i18n="foot.contact">Contact</h4><a href="mailto:sanadstack@gmail.com">sanadstack@gmail.com</a><a href="https://wa.me/201211135075" target="_blank" rel="noopener" data-i18n-html="foot.wa">WhatsApp: +20 121 113 5075</a><a href="https://cal.com/sanad-stack-6lkfny/30min" target="_blank" rel="noopener" data-i18n="foot.cal">Book on Cal.com</a></div>
 </div>
-<div class="legal"><span>&copy; 2026 SanadStack. All rights reserved.</span><button type="button" data-open="privacy">Privacy Policy</button><button type="button" data-open="terms">Terms of Service</button></div>
+<div class="legal"><span data-i18n="foot.copy">&copy; 2026 SanadStack. All rights reserved.</span><button type="button" data-open="privacy" data-i18n="foot.privacy">Privacy Policy</button><button type="button" data-open="terms" data-i18n="foot.terms">Terms of Service</button></div>
 </div></footer>
 
-<dialog id="brief" aria-labelledby="bt"><button class="x" type="button" data-close aria-label="Close">&times;</button>
-<h2 id="bt">Send a project brief</h2>
-<p class="bl">Tell me where the manual work is. I'll reply within one working day with what I would automate first.</p>
+<dialog id="brief" aria-labelledby="bt"><button class="x" type="button" data-close aria-label="Close" data-i18n-aria="ui.close">&times;</button>
+<h2 id="bt" data-i18n="brief.h2">Send a project brief</h2>
+<p class="bl" data-i18n="brief.bl">Tell me where the manual work is. I'll reply within one working day with what I would automate first.</p>
 <form id="bf">
 <p id="roiline"></p>
 <input type="hidden" name="roi_estimate" id="roi">
 <div class="f2">
-<label class="f">Name<input name="name" required autocomplete="name" placeholder="Ahmed Hassan"></label>
-<label class="f">Work email<input name="email" type="email" required autocomplete="email" placeholder="you@company.com"></label>
+<label class="f"><span data-i18n="brief.name">Name</span><input name="name" required autocomplete="name" placeholder="Ahmed Hassan" data-i18n-ph="brief.namePh"></label>
+<label class="f"><span data-i18n="brief.email">Work email</span><input name="email" type="email" required autocomplete="email" placeholder="you@company.com"></label>
 </div>
-<label class="f">Company<input name="company" autocomplete="organization" placeholder="Company or team (optional)"></label>
-<label class="f">Biggest manual bottleneck<textarea name="bottleneck" rows="4" required placeholder="e.g. We read about 200 supplier emails a day and retype the orders into the ERP by hand."></textarea></label>
-<button class="btn" type="submit" id="bs">Send brief</button>
+<label class="f"><span data-i18n="brief.company">Company</span><input name="company" autocomplete="organization" placeholder="Company or team (optional)" data-i18n-ph="brief.companyPh"></label>
+<label class="f"><span data-i18n="brief.bottleneck">Biggest manual bottleneck</span><textarea name="bottleneck" rows="4" required placeholder="e.g. We read about 200 supplier emails a day and retype the orders into the ERP by hand." data-i18n-ph="brief.bottleneckPh"></textarea></label>
+<button class="btn" type="submit" id="bs" data-i18n="brief.send">Send brief</button>
 <p id="bn" style="margin-top:12px" aria-live="polite"></p>
-<p class="after">Only used to reply to you. No list, no spam.</p>
-<div style="display:flex;flex-wrap:wrap;gap:6px 18px"><a id="fw" href="#" target="_blank" rel="noopener" hidden style="color:var(--accent);font-size:15px">Send on WhatsApp &rarr;</a><a id="fb" href="#" target="_blank" rel="noopener" hidden style="color:var(--accent);font-size:15px">Send by email &rarr;</a></div>
+<p class="after" data-i18n="brief.after">Only used to reply to you. No list, no spam.</p>
+<div style="display:flex;flex-wrap:wrap;gap:6px 18px"><a id="fw" href="#" target="_blank" rel="noopener" hidden style="color:var(--accent);font-size:15px" data-i18n-html="brief.fw">Send on WhatsApp &rarr;</a><a id="fb" href="#" target="_blank" rel="noopener" hidden style="color:var(--accent);font-size:15px" data-i18n-html="brief.fb">Send by email &rarr;</a></div>
 </form></dialog>
 
-<dialog id="privacy" aria-labelledby="pt"><button class="x" type="button" data-close aria-label="Close">&times;</button>
-<h2 id="pt">Privacy Policy</h2>
-<h3>What we collect</h3><p>The details you give us in the audit form, a project brief, a booking, or a message: name, work email, company, phone number and a description of your workflows.</p>
-<h3>How we use it</h3><p>To reply to you, schedule calls and prepare your audit. We do not sell your data, and we do not use it to train public AI models.</p>
-<h3>Who handles it</h3><p>We use service providers such as Google Forms, Cal.com, email and automation tools to run the service. They process data only to provide those services.</p>
-<h3>Analytics</h3><p>We use Meta's advertising pixel to see which ads and posts bring visitors to this site. It records the pages you visit and standard device and browser information. It does not receive the contents of any form you send us.</p><h3>Your choices</h3><p>You can ask us to access, correct or delete your data at any time by emailing sanadstack@gmail.com.</p></dialog>
+<dialog id="privacy" aria-labelledby="pt"><button class="x" type="button" data-close aria-label="Close" data-i18n-aria="ui.close">&times;</button>
+<h2 id="pt" data-i18n="pp.h2">Privacy Policy</h2>
+<h3 data-i18n="pp.c1h">What we collect</h3><p data-i18n="pp.c1p">The details you give us in the audit form, a project brief, a booking, or a message: name, work email, company, phone number and a description of your workflows.</p>
+<h3 data-i18n="pp.c2h">How we use it</h3><p data-i18n="pp.c2p">To reply to you, schedule calls and prepare your audit. We do not sell your data, and we do not use it to train public AI models.</p>
+<h3 data-i18n="pp.c3h">Who handles it</h3><p data-i18n="pp.c3p">We use service providers such as Google Forms, Cal.com, email and automation tools to run the service. They process data only to provide those services.</p>
+<h3 data-i18n="pp.c4h">Analytics</h3><p data-i18n="pp.c4p">We use Meta's advertising pixel to see which ads and posts bring visitors to this site. It records the pages you visit and standard device and browser information. It does not receive the contents of any form you send us.</p><h3 data-i18n="pp.c5h">Your choices</h3><p data-i18n="pp.c5p">You can ask us to access, correct or delete your data at any time by emailing sanadstack@gmail.com.</p></dialog>
 
-<dialog id="terms" aria-labelledby="tt"><button class="x" type="button" data-close aria-label="Close">&times;</button>
-<h2 id="tt">Terms of Service</h2>
-<h3>Scope</h3><p>The free discovery call is provided without obligation. Audits and builds are defined in a written proposal that sets scope, fees and timeline.</p>
-<h3>Estimates</h3><p>The ROI calculator and example builds are illustrative estimates, not guarantees of results.</p>
-<h3>Confidentiality and ownership</h3><p>We keep your business information confidential. Once fees for a build are paid, you own the delivered system, unless the proposal says otherwise.</p>
-<h3>Liability</h3><p>To the extent the law allows, our liability is limited to the fees you paid for the relevant work.</p>
-<h3>Contact</h3><p>Questions about these terms: sanadstack@gmail.com.</p></dialog>
+<dialog id="terms" aria-labelledby="tt"><button class="x" type="button" data-close aria-label="Close" data-i18n-aria="ui.close">&times;</button>
+<h2 id="tt" data-i18n="tos.h2">Terms of Service</h2>
+<h3 data-i18n="tos.c1h">Scope</h3><p data-i18n="tos.c1p">The free discovery call is provided without obligation. Audits and builds are defined in a written proposal that sets scope, fees and timeline.</p>
+<h3 data-i18n="tos.c2h">Estimates</h3><p data-i18n="tos.c2p">The ROI calculator and example builds are illustrative estimates, not guarantees of results.</p>
+<h3 data-i18n="tos.c3h">Confidentiality and ownership</h3><p data-i18n="tos.c3p">We keep your business information confidential. Once fees for a build are paid, you own the delivered system, unless the proposal says otherwise.</p>
+<h3 data-i18n="tos.c4h">Liability</h3><p data-i18n="tos.c4p">To the extent the law allows, our liability is limited to the fees you paid for the relevant work.</p>
+<h3 data-i18n="tos.c5h">Contact</h3><p data-i18n="tos.c5p">Questions about these terms: sanadstack@gmail.com.</p></dialog>
 
-<button class="ai-t" id="ai-t" type="button" aria-expanded="false" aria-controls="ai"><span class="dot"></span>Ask SanadStack AI</button>
-<div class="ai" id="ai" role="dialog" aria-label="Ask SanadStack AI" hidden>
-<div class="ai-h"><div>SanadStack AI<small>Ask about services, audits and integrations</small></div><button class="x" id="ai-x" type="button" aria-label="Close chat">&times;</button></div>
+<button class="ai-t" id="ai-t" type="button" aria-expanded="false" aria-controls="ai"><span class="dot"></span><span data-i18n="chat.btn">Ask SanadStack AI</span></button>
+<div class="ai" id="ai" role="dialog" aria-label="Ask SanadStack AI" data-i18n-aria="chat.btn" hidden>
+<div class="ai-h"><div>SanadStack AI<small data-i18n="chat.sub">Ask about services, audits and integrations</small></div><button class="x" id="ai-x" type="button" aria-label="Close chat" data-i18n-aria="chat.close">&times;</button></div>
 <div class="ai-m" id="ai-m" aria-live="polite"></div>
-<div class="chips" id="chips"><button type="button">Can you integrate with Odoo?</button><button type="button">How does the 1–2 week audit work?</button><button type="button">What does a typical build cost?</button></div>
-<form class="ai-f" id="ai-f"><input id="ai-i" placeholder="Type your question" autocomplete="off" aria-label="Your message"><button class="btn sm" type="submit">Send</button></form>
+<div class="chips" id="chips"><button type="button" data-i18n="chat.q1">Can you integrate with Odoo?</button><button type="button" data-i18n="chat.q2">How does the 1&ndash;2 week audit work?</button><button type="button" data-i18n="chat.q3">What does a typical build cost?</button></div>
+<form class="ai-f" id="ai-f"><input id="ai-i" placeholder="Type your question" autocomplete="off" aria-label="Your message" data-i18n-ph="chat.inputPh" data-i18n-aria="chat.inputAria"><button class="btn sm" type="submit" data-i18n="chat.send">Send</button></form>
 </div>
+
 <script>
 const LEAD_WEBHOOK_URL="https://sanadstack.app.n8n.cloud/webhook/48fcdbfa-39c0-4eab-9115-b9c0f9a2c97b";
 const CHAT_WEBHOOK_URL="https://sanadstack.app.n8n.cloud/webhook/5dee134b-4792-42f8-a0a2-c6e3e76b3c9e";
 const CONFIG={BOOK_URL:"/audit/",RATES_URL:"https://open.er-api.com/v6/latest/USD",LINKEDIN_URL:"https://www.linkedin.com/in/mohamed-moharam-a1aa66334",EMAIL:"sanadstack@gmail.com",WHATSAPP:"201211135075"};
+
+var AR={
+"doc.title":"SanadStack: أنظمة ذكاء اصطناعي مخصّصة وأتمتة سير العمل",
+"nav.label":"التنقّل الرئيسي",
+"nav.services":"الخدمات",
+"nav.calc":"حاسبة العائد",
+"nav.work":"نماذج من أعمالنا",
+"nav.process":"كيف نعمل",
+"nav.faq":"الأسئلة الشائعة",
+"nav.book":"احجز تدقيقًا",
+"hero.h1":"تخلَّص من العمليات اليدوية بأنظمة ذكاء اصطناعي مخصّصة وسير عمل يعمل ذاتيًا",
+"hero.sub":"نبني مساعدين وتكاملات وأتمتة بالذكاء الاصطناعي تُخرج العمل المتكرّر من على كاهل فريقك، ليقضي ساعاته في اتخاذ القرارات بدلًا من إدخال البيانات.",
+"hero.cta":"احجز تدقيق أتمتة مجاني لمدة 30 دقيقة",
+"hero.wa":"تحدّث معنا على WhatsApp",
+"hero.inquiry":"أرسل استفسارًا",
+"calc.title":"كم يكلّفك العمل اليدوي؟",
+"calc.hint":"عدّل الأرقام لتطابق فريقك.",
+"calc.currency":"العملة",
+"calc.emp":"عدد من يؤدّون العمل اليدوي",
+"calc.hrs":"ساعات العمل اليدوي للفرد في اليوم",
+"calc.rate":"متوسط التكلفة للساعة",
+"calc.pct":"النسبة التي يمكن أتمتتها",
+"calc.costLabel":"تكلفة العمل اليدوي لديك",
+"calc.saveMonth":"توفير شهري محتمل",
+"calc.saveYear":"توفير سنوي محتمل",
+"calc.auditBtn":"دقّق هذه العمليات &larr;",
+"calc.note":"يفترض 20 يوم عمل في الشهر. النسبة القابلة للأتمتة تقديرية، والتدقيق يقيس الرقم الفعلي لعملياتك. أسعار تقريبية:",
+"pipe.alt":"مسار النظام: محادثات WhatsApp والعملاء المحتملون، وأنظمة ERP وCRM، وملفات PDF وإجراءات العمل، والبريد وواجهات API، تغذّي نواة SanadStack للذكاء الاصطناعي، التي تُخرج صفقات مؤهّلة في CRM وعروض أسعار وفواتير فورية وصفر عمليات يدوية.",
+"pipe.in1":"WhatsApp والعملاء المحتملون",
+"pipe.in1s":"المحادثات والنماذج الواردة",
+"pipe.in2":"ERP وCRM",
+"pipe.in2s":"السجلات ومسارات البيع",
+"pipe.in3":"ملفات PDF وإجراءات العمل",
+"pipe.in3s":"العقود والإجراءات",
+"pipe.in4":"البريد الإلكتروني وواجهات API",
+"pipe.in4s":"صناديق البريد والويب هوك",
+"pipe.out1":"صفقات مؤهّلة في CRM",
+"pipe.out1s":"مُقيَّمة وموجّهة",
+"pipe.out2":"عروض أسعار وفواتير فورية",
+"pipe.out2s":"تُنشأ وتُرسل وتُسجّل",
+"pipe.out3":"صفر عمليات يدوية",
+"pipe.out3s":"لا نسخ ولصق بين الأدوات",
+"tools.lead":"مبني على ويتكامل مع:",
+"stat1v":"30 دقيقة",
+"stat1l":"مكالمة تدقيق مجانية",
+"stat2v":"أسبوع إلى أسبوعين",
+"stat2l":"تدقيق جاهزية الذكاء الاصطناعي",
+"stat3v":"4",
+"stat3l":"خطوط خدمة",
+"stat4v":"4 خطوات",
+"stat4l":"من التدقيق إلى الدعم",
+"svc.h2":"خدمات مبنية حول المشكلة، لا حول الأداة",
+"tag.vectordb":"قاعدة بيانات متجهية",
+"tag.webhooks":"Webhooks",
+"tag.cv":"الرؤية الحاسوبية",
+"tag.fullstack":"ذكاء اصطناعي متكامل",
+"tag.blueprint":"مخطط النظام",
+"tag.roi":"خريطة العائد",
+"tag.lockin":"بلا احتكار",
+"tag.doca":"أتمتة المستندات",
+"tag.wfa":"أتمتة سير العمل",
+"svc1.h3":"أنظمة المعرفة المؤسسية وAgentic RAG",
+"svc1.p":"حوّل ملفات PDF وإجراءات العمل وكراسات الشروط وقواعد بيانات SQL الداخلية إلى مساعد ذكاء اصطناعي بلا هلوسة، مع بحث متجهي هجين واستشهادات مصادر قابلة للتحقق.",
+"svc2.h3":"مسارات عمل مستقلة من البداية إلى النهاية",
+"svc2.p":"اربط WhatsApp Business API وأنظمة CRM وERP وأدوات المحاسبة، ليجري تأهيل العملاء المحتملين وإعداد عروض الأسعار والفواتير والتقارير في أقل من 3 ثوانٍ وبلا أي إدخال يدوي.",
+"svc3.h3":"أدوات ذكاء اصطناعي مخصّصة ورؤية حاسوبية ولوحات معلومات",
+"svc3.p":"نبني تطبيقات ويب داخلية جاهزة للإنتاج، وبوابات مؤشرات أداء للإدارة، وواجهات رؤية حاسوبية أو تعلّم آلي تنبؤي، منشورة على خوادم Docker تملكها بالكامل.",
+"svc4.h3":"تصميم معماري وتدقيق أتمتة عالي العائد",
+"svc4.p":"تشخيص عملي يرسم أعلى نقاط الاختناق التشغيلي تكلفةً، ونقاط تكامل API، وجدول استرداد التكلفة بدقة، مع مخطط كامل قبل أن تلتزم ببناء كامل.",
+"work.h2":"نماذج من أنظمتنا",
+"work.lead":"أنظمة تعمل في الإنتاج بناها مهندسنا المؤسس، ولكل منها المشكلة والمعمارية والأثر.",
+"flow.alt":"مسار المعمارية",
+"cta.similar":"ابنِ شيئًا مشابهًا &larr;",
+"dl.problem":"المشكلة",
+"dl.built":"بُني باستخدام",
+"dl.impact":"الأثر",
+"c1.h3":"نظام معرفة وذكاء مستندات قائم على Agentic RAG",
+"c1.sub":"إجابات من مستنداتك أنت، مع ذكر المصدر",
+"c1.f1":"مستندات بصيغ متعددة",
+"c1.f2":"تقطيع دلالي (LangChain)",
+"c1.f3":"استرجاع متجهي هجين",
+"c1.f4":"استدلال وكيلي متحقَّق عبر Pydantic + استشهاد بالمصادر",
+"c1.problem":"تجد الفرق المؤسسية صعوبة في الحصول على إجابات دقيقة وقابلة للتحقق من إجراءات العمل الداخلية وملفات PDF ووثائق السياسات المتفرقة، دون هلوسة من نماذج اللغة.",
+"c1.impact":"إجابات فورية مسنودة بالاستشهادات مع تحقق صارم من البنية، فيمكن تتبّع كل ادعاء إلى مصدره.",
+"c2.h3":"Docu-Flow AI: محرّك العروض الفنية والردود على كراسات الشروط المسنود بالأدلة",
+"c2.sub":"يقرأ كراسة الشروط ويصوغ الرد بندًا بندًا",
+"c2.f1":"رفع كراسة الشروط PDF",
+"c2.f2":"استخراج البنود والمتطلبات",
+"c2.f3":"استرجاع المعرفة عبر RAG",
+"c2.f4":"مسودة مسنودة بالأدلة + مصفوفة مطابقة",
+"c2.problem":"تقضي فرق البيع والهندسة أيامًا في قراءة كراسات شروط طويلة يدويًا، واستخراج متطلبات المطابقة، وصياغة العروض الفنية.",
+"c2.impact":"يقلّص زمن صياغة العرض من أيام إلى أقل من 30 دقيقة، مع ربط كل رد ببند كراسة الشروط مباشرة.",
+"c3.h3":"MailFlow AI: منصّة لفرز البريد الوارد وصياغة الردود تلقائيًا بالاعتماد على RAG",
+"c3.sub":"يفرز البريد الوارد ويصوغ الردود، ويبقى الإرسال بموافقة إنسان",
+"c3.f1":"محفّز البريد الوارد",
+"c3.f2":"مصنّف النية ودرجة الإلحاح",
+"c3.f3":"بحث RAG في معرفة الشركة",
+"c3.f4":"مسودة واعية بالسياق + مزامنة CRM",
+"c3.problem":"تؤدي الأعداد الكبيرة من استفسارات العملاء وطلبات عروض الأسعار إلى بطء في الرد وتفاوت في الإجابات بين صناديق الدعم والبيع.",
+"c3.impact":"يؤتمت أكثر من 80% من فرز البريد الروتيني وصياغة الردود، مع إبقاء موافقة بشرية قبل الإرسال.",
+"c4.h3":"محرّك رؤية حاسوبية متعدد الوسائط وفرز آلي",
+"c4.sub":"يصنّف الصور ويقيّم المخاطر ويوصي بالخطوة التالية",
+"c4.f1":"رفع الصورة + معالجة مسبقة بـOpenCV",
+"c4.f2":"مصنّف CNN مضبوط بدقة (MobileNetV2)",
+"c4.f3":"نموذج تقييم مخاطر منظّم",
+"c4.f4":"أسئلة وأجوبة على الأدلة عبر RAG",
+"c4.problem":"يفقد العاملون في التشغيل والمتخصصون ساعات في فحص الصور يدويًا، وتصنيف المدخلات البصرية، ومقارنة السجلات المنظّمة بالأدلة الفنية.",
+"c4.impact":"يجمع التصنيف البصري الفوري مع تقييم تنبؤي منظّم وتوصيات مسنودة بالأدلة في تطبيق ويب واحد يعمل عبر API.",
+"proc.h2":"كيف نعمل",
+"proc1.h3":"تدقيق سير العمل",
+"proc1.p":"نرسم عمليتك الحالية ونحدّد العمل الذي يستحق الأتمتة.",
+"proc2.h3":"تصميم النظام",
+"proc2.p":"تحصل على خطة واضحة ونطاق وجدول زمني قبل أن نبدأ البناء.",
+"proc3.h3":"البناء والتكامل",
+"proc3.p":"نربط النظام بأدواتك ونختبره ببياناتك الحقيقية.",
+"proc4.h3":"التسليم والدعم",
+"proc4.p":"ندرّب فريقك ونبقى معك ضمن دعم مُدار.",
+"why.h2":"لماذا تبني الفرق مع SanadStack",
+"why1.h3":"تواصل مباشر مع المهندسين",
+"why1.p":"تعمل مباشرة مع مهندسي أنظمة الذكاء الاصطناعي الذين يبنون منظومتك، بلا وسطاء من إدارة الحسابات.",
+"why2.h3":"نطاق ثابت وعائد سريع",
+"why2.p":"كل بناء يبدأ بتدقيق من أسبوع إلى أسبوعين، فتعرف مدة استرداد التكلفة قبل الالتزام بالتطوير الكامل.",
+"why3.h3":"بلا ارتباط بمورّد واحد",
+"why3.p":"مبني على بنية مفتوحة ومعيارية (FastAPI وn8n وPostgreSQL) يملكها فريقك بالكامل.",
+"why4.h3":"بياناتك تبقى ملكك",
+"why4.p":"لا تُستخدم بياناتك لتدريب نماذج عامة. ويمكننا النشر على بنيتك التحتية أو على خادم معزول عند الحاجة، ونمنح كل نظام الصلاحيات التي يحتاجها فقط.",
+"about.h2":"بُني على يد مهندسي ذكاء اصطناعي وأتمتة",
+"about.lead":"يقود SanadStack مهندسها المؤسس، الذي يصمّم نظامك ويبنيه بنفسه.",
+"about.role":"مهندس أنظمة ذكاء اصطناعي وأتمتة",
+"about.loc":"مقيم في مصر، ويخدم فرق الأعمال في الشرق الأوسط وشمال أفريقيا والعالم.",
+"about.li":"الملف الشخصي على LinkedIn &larr;",
+"eng.h2":"كيف تسير مراحل التعاقد",
+"eng.s1":"الخطوة 1",
+"eng.s2":"الخطوة 2",
+"eng.s3":"الخطوة 3",
+"eng1.h3":"مكالمة استكشاف",
+"eng1.meta":"مجانية &middot; 30 دقيقة",
+"eng1.p":"تقييم سريع لنقاط الاختناق اليدوية لديك.",
+"eng2.h3":"تدقيق جاهزية الذكاء الاصطناعي",
+"eng2.meta":"أسبوع إلى أسبوعين &middot; أجر ثابت",
+"eng2.p":"رسم كامل لسير العمل، ونموذج للعائد، ومخطط تقني، يُخصم من قيمة البناء.",
+"eng3.h3":"بناء مخصّص ودعم مُدار",
+"eng3.meta":"نطاق مخصّص",
+"eng3.p":"نشر في الإنتاج، وتسليم للفريق، ومتابعة مستمرة.",
+"faq.h2":"أسئلة شائعة",
+"faq1.q":"ماذا يحدث في التدقيق المجاني؟",
+"faq1.a":"نقضي 30 دقيقة على العمل اليدوي الذي يكرّره فريقك أكثر من غيره، ثم نخبرك أين تُردّ الأتمتة تكلفتها بأسرع شكل. ولا يوجد أي التزام بالاستمرار.",
+"faq2.q":"هل تُستخدم بياناتي لتدريب نماذج ذكاء اصطناعي عامة؟",
+"faq2.a":"لا. لا تُستخدم بياناتك لتدريب نماذج عامة، ويمكننا النشر على بنيتك التحتية أو على خادم معزول عند الحاجة.",
+"faq3.q":"هل يمكنكم العمل بالأدوات التي نستخدمها بالفعل؟",
+"faq3.a":"نتكامل مع أدوات مثل n8n وOdoo وPostgreSQL وWhatsApp Business وOpenAI. ويؤكد التدقيق ما يناسب منظومتك.",
+"faq4.q":"كم يستغرق المشروع؟",
+"faq4.a":"يعتمد على النطاق. يستغرق تدقيق الجاهزية من أسبوع إلى أسبوعين، وينتهي بخطة وجدول زمني توافق عليهما قبل أن نبدأ البناء.",
+"book.h2":"اكتشف ما يمكننا أتمتته لك",
+"book.wa":"أو راسلنا على WhatsApp",
+"foot.tag":"أنظمة ذكاء اصطناعي مخصّصة وسير عمل مستقل لفرق الأعمال.",
+"foot.company":"الشركة",
+"foot.work":"نماذج من أنظمتنا",
+"foot.process":"كيف نعمل",
+"foot.brief":"أرسل ملخص مشروع",
+"foot.contact":"التواصل",
+"foot.wa":"<span dir=\"ltr\">WhatsApp: +20 121 113 5075</span>",
+"foot.cal":"احجز عبر Cal.com",
+"foot.copy":"&copy; 2026 SanadStack. جميع الحقوق محفوظة.",
+"foot.privacy":"سياسة الخصوصية",
+"foot.terms":"شروط الخدمة",
+"ui.close":"إغلاق",
+"brief.h2":"أرسل ملخص مشروع",
+"brief.bl":"أخبرني أين يقع العمل اليدوي. سأرد خلال يوم عمل واحد بما سأبدأ بأتمتته.",
+"brief.name":"الاسم",
+"brief.namePh":"أحمد حسن",
+"brief.email":"بريد العمل",
+"brief.company":"الشركة",
+"brief.companyPh":"الشركة أو الفريق (اختياري)",
+"brief.bottleneck":"أكبر نقطة اختناق يدوية",
+"brief.bottleneckPh":"مثال: نقرأ نحو 200 بريد من الموردين يوميًا ونُعيد إدخال الطلبات في نظام ERP يدويًا.",
+"brief.send":"أرسل الملخص",
+"brief.after":"تُستخدم للرد عليك فقط. لا قوائم بريدية ولا رسائل مزعجة.",
+"brief.fw":"أرسل عبر WhatsApp &larr;",
+"brief.fb":"أرسل بالبريد الإلكتروني &larr;",
+"pp.h2":"سياسة الخصوصية",
+"pp.c1h":"ما نجمعه",
+"pp.c1p":"البيانات التي تعطينا إياها في نموذج التدقيق أو ملخص المشروع أو الحجز أو الرسالة: الاسم، وبريد العمل، والشركة، ورقم الهاتف، ووصف لعملياتك.",
+"pp.c2h":"كيف نستخدمها",
+"pp.c2p":"للرد عليك، وتحديد مواعيد المكالمات، وإعداد تدقيقك. لا نبيع بياناتك، ولا نستخدمها لتدريب نماذج ذكاء اصطناعي عامة.",
+"pp.c3h":"من يتعامل معها",
+"pp.c3p":"نستخدم مزوّدي خدمات مثل Google Forms وCal.com وأدوات البريد والأتمتة لتشغيل الخدمة، وهم يعالجون البيانات لتقديم تلك الخدمات فقط.",
+"pp.c4h":"التحليلات",
+"pp.c4p":"نستخدم بكسل إعلانات Meta لمعرفة الإعلانات والمنشورات التي تجلب الزوار إلى هذا الموقع. يسجّل الصفحات التي تزورها ومعلومات الجهاز والمتصفح المعتادة، ولا يتلقى محتوى أي نموذج ترسله إلينا.",
+"pp.c5h":"خياراتك",
+"pp.c5p":"يمكنك أن تطلب منا الاطلاع على بياناتك أو تصحيحها أو حذفها في أي وقت عبر البريد sanadstack@gmail.com.",
+"tos.h2":"شروط الخدمة",
+"tos.c1h":"النطاق",
+"tos.c1p":"مكالمة الاستكشاف مجانية وبلا التزام. ويُحدَّد التدقيق والبناء في عرض مكتوب يبيّن النطاق والأجور والجدول الزمني.",
+"tos.c2h":"التقديرات",
+"tos.c2p":"حاسبة العائد والنماذج المعروضة تقديرات توضيحية، وليست ضمانًا للنتائج.",
+"tos.c3h":"السرية والملكية",
+"tos.c3p":"نحفظ سرية معلومات عملك. وبعد سداد أجور البناء تصبح النظام المُسلَّم ملكك، إلا إذا نصّ العرض على غير ذلك.",
+"tos.c4h":"المسؤولية",
+"tos.c4p":"في حدود ما يسمح به القانون، تقتصر مسؤوليتنا على الأجور المدفوعة عن العمل المعني.",
+"tos.c5h":"التواصل",
+"tos.c5p":"أسئلة حول هذه الشروط: sanadstack@gmail.com.",
+"chat.btn":"اسأل SanadStack AI",
+"chat.sub":"اسأل عن الخدمات والتدقيقات والتكاملات",
+"chat.close":"إغلاق المحادثة",
+"chat.q1":"هل يمكنكم التكامل مع Odoo؟",
+"chat.q2":"كيف يعمل تدقيق أسبوع إلى أسبوعين؟",
+"chat.q3":"كم تكلّف عملية بناء نموذجية؟",
+"chat.inputPh":"اكتب سؤالك",
+"chat.inputAria":"رسالتك",
+"chat.send":"إرسال"
+};
+
+var TXT={
+en:{
+"theme.toLight":"Switch to light mode","theme.toDark":"Switch to dark mode",
+"lang.toAr":"Switch to Arabic","lang.toEn":"Switch to English",
+"calc.perMonth":"/ month",
+"rates.live":"live rates, ",
+"roiUi":"Your estimate: Monthly manual cost: %C | Possible monthly saving: %M | Possible yearly saving: %Y (%P automated, %U)",
+"brief.sending":"Sending…",
+"brief.ok":"Thank you. We received your brief and will reply by email soon.",
+"brief.fail":"We could not send your brief automatically. Please send it directly:",
+"brief.notconnected":"Thanks! Our inquiry form is being connected, so please send your brief directly with one click:",
+"brief.preSimilar":"Similar to: ",
+"brief.preBottleneck":"Our biggest manual bottleneck: ",
+"brief.fbName":"Name:","brief.fbEmail":"Work email:","brief.fbCompany":"Company:","brief.fbRoi":"ROI estimate:","brief.fbBottleneck":"Biggest manual bottleneck:",
+"brief.fbSubject":"Project brief from ","brief.waIntro":"Hi SanadStack, here is my project brief:\n\n",
+"chat.greeting":"Hi, I’m the SanadStack AI assistant. Ask me about our services, the audit, or the tools we integrate with.",
+"chat.cta":"Book a free 30-min audit",
+"chat.typing":"Typing",
+"chat.noteLive":"Could not reach the live assistant, so this is a built-in answer.",
+"chat.noteOff":"Built-in answer: the live assistant is not connected yet.",
+"a.cost":"There is no single price, because it depends on scope. The first call is free, the readiness audit is a fixed fee, and builds are scoped from the audit results, so you know the cost and payback before committing.",
+"a.odoo":"Yes, Odoo is one of the systems we integrate with, along with n8n, PostgreSQL and WhatsApp Business.\n\n- We connect it to your CRM, email and WhatsApp flows\n- The audit confirms the right approach for your setup",
+"a.audit":"The readiness audit takes 1–2 weeks at a fixed fee:\n\n- **Map** your current workflows\n- **Model** the ROI of automating them\n- **Blueprint** the technical solution\n\nThe fee is credited toward your build.",
+"a.def":"Happy to help. I can answer questions about our services, the audit and the tools we integrate with. For anything specific to your business, the quickest way is a free 30-minute audit call."
+},
+ar:{
+"theme.toLight":"التبديل إلى الوضع الفاتح","theme.toDark":"التبديل إلى الوضع الداكن",
+"lang.toEn":"التبديل إلى الإنجليزية",
+"calc.perMonth":"شهريًا",
+"rates.live":"أسعار مباشرة، ",
+"roiUi":"تقديرك: تكلفة العمل اليدوي الشهرية %C، توفير شهري محتمل %M، توفير سنوي محتمل %Y (%P مؤتمتة، %U)",
+"brief.sending":"جارٍ الإرسال…",
+"brief.ok":"شكرًا لك. استلمنا ملخصك وسنرد بالبريد الإلكتروني قريبًا.",
+"brief.fail":"لم نتمكن من إرسال ملخصك تلقائيًا. يُرجى إرساله مباشرة:",
+"brief.notconnected":"شكرًا! يجري ربط نموذج الاستفسار، لذا أرسل ملخصك مباشرة بنقرة واحدة:",
+"brief.preSimilar":"مشابه لـ: ",
+"brief.preBottleneck":"أكبر نقطة اختناق يدوية لدينا: ",
+"brief.fbName":"الاسم:","brief.fbEmail":"بريد العمل:","brief.fbCompany":"الشركة:","brief.fbRoi":"تقدير العائد:","brief.fbBottleneck":"أكبر نقطة اختناق يدوية:",
+"brief.fbSubject":"ملخص مشروع من ","brief.waIntro":"مرحبًا SanadStack، هذا ملخص مشروعي:\n\n",
+"chat.greeting":"مرحبًا، أنا مساعد SanadStack الذكي. اسألني عن خدماتنا أو التدقيق أو الأدوات التي نتكامل معها.",
+"chat.cta":"احجز تدقيقًا مجانيًا لمدة 30 دقيقة",
+"chat.typing":"يكتب",
+"chat.noteLive":"تعذّر الوصول إلى المساعد المباشر، لذا هذه إجابة مدمجة.",
+"chat.noteOff":"إجابة مدمجة: المساعد المباشر غير موصول بعد.",
+"a.cost":"لا يوجد سعر واحد، لأن الأمر يعتمد على النطاق. المكالمة الأولى مجانية، وتدقيق الجاهزية بأجر ثابت، والبناء يُحدَّد نطاقه من نتائج التدقيق، فتعرف التكلفة والعائد قبل الالتزام.",
+"a.odoo":"نعم، Odoo أحد الأنظمة التي نتكامل معها، إلى جانب n8n وPostgreSQL وWhatsApp Business.\n\n- نربطه بمسارات CRM والبريد وWhatsApp لديك\n- ويؤكد التدقيق المقاربة المناسبة لإعدادك",
+"a.audit":"يستغرق تدقيق الجاهزية من أسبوع إلى أسبوعين بأجر ثابت:\n\n- **رسم** عملياتك الحالية\n- **نمذجة** العائد من أتمتتها\n- **مخطط** الحل التقني\n\nويُخصم الأجر من قيمة البناء.",
+"a.def":"بكل سرور. أستطيع الإجابة عن الخدمات والتدقيق والأدوات التي نتكامل معها. وللأمور الخاصة بعملك، أسرع طريق هو مكالمة تدقيق مجانية لمدة 30 دقيقة."
+}
+};
+
 (function(){
 var $=function(i){return document.getElementById(i)};
-var RATES={USD:1,AED:3.67,SAR:3.75,EGP:50},cur="USD";
+var root=document.documentElement;
+var LANG="en",EN_CACHE={},userSent=false;
+var RATES={USD:1,AED:3.67,SAR:3.75,EGP:50},cur="USD",last={cost:9000,save:7200,year:86400,pct:80};
+
+function t(k){var v=(TXT[LANG]&&TXT[LANG][k]);if(v==null&&LANG==="ar")v=AR[k];if(v==null)v=EN_CACHE["h:"+k];if(v==null)v=EN_CACHE["p:"+k];if(v==null)v=(TXT.en&&TXT.en[k]);return v==null?k:v}
+
+/* ---------- language ---------- */
+function captureEN(){
+document.querySelectorAll("[data-i18n],[data-i18n-html]").forEach(function(el){
+var k=el.getAttribute("data-i18n")||el.getAttribute("data-i18n-html");EN_CACHE["h:"+k]=el.innerHTML});
+document.querySelectorAll("[data-i18n-ph]").forEach(function(el){EN_CACHE["p:"+el.getAttribute("data-i18n-ph")]=el.getAttribute("placeholder")||""});
+document.querySelectorAll("[data-i18n-aria]").forEach(function(el){EN_CACHE["a:"+el.getAttribute("data-i18n-aria")]=el.getAttribute("aria-label")||""});
+EN_CACHE.title=document.title;
+}
+function setLang(l){
+LANG=(l==="ar")?"ar":"en";
+var ar=LANG==="ar";
+root.setAttribute("lang",LANG);
+root.setAttribute("dir",ar?"rtl":"ltr");
+document.querySelectorAll("[data-i18n],[data-i18n-html]").forEach(function(el){
+var k=el.getAttribute("data-i18n")||el.getAttribute("data-i18n-html");
+el.innerHTML=ar?(AR[k]!=null?AR[k]:EN_CACHE["h:"+k]):EN_CACHE["h:"+k]});
+document.querySelectorAll("[data-i18n-ph]").forEach(function(el){
+var k=el.getAttribute("data-i18n-ph");el.setAttribute("placeholder",ar&&AR[k]!=null?AR[k]:EN_CACHE["p:"+k])});
+document.querySelectorAll("[data-i18n-aria]").forEach(function(el){
+var k=el.getAttribute("data-i18n-aria");el.setAttribute("aria-label",ar&&AR[k]!=null?AR[k]:EN_CACHE["a:"+k])});
+document.title=ar?(AR["doc.title"]||EN_CACHE.title):EN_CACHE.title;
+var lb=$("lang");if(lb){lb.setAttribute("aria-pressed",ar?"true":"false");lb.setAttribute("aria-label",ar?TXT.ar["lang.toEn"]:TXT.en["lang.toAr"])}
+var ll=$("lang-lbl");if(ll)ll.textContent=ar?"EN":"AR";
+applyTheme(root.getAttribute("data-theme")==="light"?"light":"dark");
+renderRates();calc();
+if($("roiline")&&$("roiline").innerHTML)renderRoiLine();
+if(!userSent){ms.innerHTML="";say(t("chat.greeting"))}
+try{localStorage.setItem("sanadstack_lang",LANG)}catch(e){}
+}
+
+/* ---------- calculator ---------- */
 function money(v){return new Intl.NumberFormat("en-US",{style:"currency",currency:cur,maximumFractionDigits:0}).format(v)}
 function num(el,min,max){var v=parseFloat(el.value);if(isNaN(v))v=0;return Math.min(max,Math.max(min,v))}
+function ltr(s){return '<span dir="ltr">'+s+'</span>'}
 function calc(){
 var e=num($("emp"),0,1000),h=num($("hrs"),0,12),r=num($("rate"),0,1000000),p=parseInt($("pct").value,10)/100;
 var cost=e*h*r*20,save=cost*p;
-$("pctv").textContent=Math.round(p*100)+"%";
-$("cost").textContent=money(cost)+" / month";
-$("save").textContent=money(save);
-$("year").textContent=money(save*12);
+last={cost:cost,save:save,year:save*12,pct:Math.round(p*100)};
+$("pctv").textContent=last.pct+"%";
+$("cost").innerHTML=ltr(money(cost))+" "+t("calc.perMonth");
+$("save").innerHTML=ltr(money(save));
+$("year").innerHTML=ltr(money(save*12));
 }
 ["emp","hrs","rate","pct"].forEach(function(i){$(i).addEventListener("input",calc)});
 document.querySelectorAll("[data-c]").forEach(function(b){b.addEventListener("click",function(){
@@ -461,42 +778,54 @@ $("rate").value=Math.round(num($("rate"),0,1000000)*RATES[c]/RATES[cur]);
 cur=c;$("cc").textContent=c;
 document.querySelectorAll("[data-c]").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});
 calc();})});
-$("rn").textContent="1 USD = "+RATES.AED+" AED, "+RATES.SAR+" SAR, "+RATES.EGP+" EGP";
-calc();
-function roiText(){return "Monthly manual cost: "+$("cost").textContent.replace(" / month","")+" | Possible monthly saving: "+$("save").textContent+" | Possible yearly saving: "+$("year").textContent+" ("+$("pctv").textContent+" automated, "+cur+")"}
-document.querySelectorAll("[data-open]").forEach(function(b){b.addEventListener("click",function(){var id=b.getAttribute("data-open");if(id==="brief"){var t=roiText();$("roi").value=t;$("roiline").textContent="Your estimate: "+t;$("bn").textContent="";$("fb").hidden=true;$("fw").hidden=true;var tp=b.getAttribute("data-topic");if(tp)bf.querySelector("textarea").value="Similar to: "+tp+"\n\nOur biggest manual bottleneck: "}$(id).showModal();if(id==="brief"&&b.getAttribute("data-topic")){var ta=bf.querySelector("textarea");ta.focus();ta.setSelectionRange(ta.value.length,ta.value.length)}})});
+var ratesLive=false;
+function renderRates(live){
+if(typeof live==="boolean")ratesLive=live;
+function f(v){return ratesLive?v.toFixed(2):String(v)}
+$("rn").innerHTML=ltr((ratesLive?t("rates.live"):"")+"1 USD = "+f(RATES.AED)+" AED, "+f(RATES.SAR)+" SAR, "+f(RATES.EGP)+" EGP");
+}
+function roiData(){return "Monthly manual cost: "+money(last.cost)+" | Possible monthly saving: "+money(last.save)+" | Possible yearly saving: "+money(last.year)+" ("+last.pct+"% automated, "+cur+")"}
+function renderRoiLine(){
+$("roiline").innerHTML=t("roiUi").replace("%C",ltr(money(last.cost))).replace("%M",ltr(money(last.save))).replace("%Y",ltr(money(last.year))).replace("%P",last.pct+"%").replace("%U",cur);
+}
+renderRates(false);calc();
+
+/* ---------- dialogs ---------- */
+document.querySelectorAll("[data-open]").forEach(function(b){b.addEventListener("click",function(){var id=b.getAttribute("data-open");if(id==="brief"){var t2=roiData();$("roi").value=t2;renderRoiLine();$("bn").textContent="";$("fb").hidden=true;$("fw").hidden=true;var tp=b.getAttribute(LANG==="ar"?"data-topic-ar":"data-topic");if(tp)bf.querySelector("textarea").value=t("brief.preSimilar")+tp+"\n\n"+t("brief.preBottleneck")}$(id).showModal();if(id==="brief"&&b.getAttribute("data-topic")){var ta=bf.querySelector("textarea");ta.focus();ta.setSelectionRange(ta.value.length,ta.value.length)}})});
 document.querySelectorAll("dialog").forEach(function(d){
 d.addEventListener("click",function(e){if(e.target===d)d.close()});
 d.querySelectorAll("[data-close]").forEach(function(x){x.addEventListener("click",function(){d.close()})});});
 function isSet(u){return !!u&&/^https?:\/\//.test(u)&&u.indexOf("YOUR_")<0}
 function post(url,body,ms){
-var c=new AbortController(),t=setTimeout(function(){c.abort()},ms);
+var c=new AbortController(),tm=setTimeout(function(){c.abort()},ms);
 return fetch(url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body),signal:c.signal})
-.then(function(r){clearTimeout(t);if(!r.ok)throw new Error("HTTP "+r.status);return r.json().catch(function(){return {}})},function(e){clearTimeout(t);throw e});
+.then(function(r){clearTimeout(tm);if(!r.ok)throw new Error("HTTP "+r.status);return r.json().catch(function(){return {}})},function(e){clearTimeout(tm);throw e});
 }
-if(CONFIG.RATES_URL){fetch(CONFIG.RATES_URL).then(function(r){return r.json()}).then(function(d){var q=d&&d.rates;if(q&&q.AED&&q.SAR&&q.EGP){RATES.AED=q.AED;RATES.SAR=q.SAR;RATES.EGP=q.EGP;$("rn").textContent="live rates, 1 USD = "+q.AED.toFixed(2)+" AED, "+q.SAR.toFixed(2)+" SAR, "+q.EGP.toFixed(2)+" EGP"}}).catch(function(){})}
+if(CONFIG.RATES_URL){fetch(CONFIG.RATES_URL).then(function(r){return r.json()}).then(function(d){var q=d&&d.rates;if(q&&q.AED&&q.SAR&&q.EGP){RATES.AED=q.AED;RATES.SAR=q.SAR;RATES.EGP=q.EGP;renderRates(true)}}).catch(function(){})}
 
+/* ---------- brief form ---------- */
 var bf=$("bf");
 bf.addEventListener("submit",function(e){
 e.preventDefault();
 var f=new FormData(bf),btn=$("bs"),st=$("bn");
 var d={name:f.get("name"),email:f.get("email"),company:f.get("company"),bottleneck:f.get("bottleneck"),roi_estimate:f.get("roi_estimate")};
-btn.disabled=true;btn.textContent="Sending…";st.textContent="";$("fb").hidden=true;$("fw").hidden=true;
+btn.disabled=true;btn.textContent=t("brief.sending");st.textContent="";$("fb").hidden=true;$("fw").hidden=true;
 d.source="sanadstack-website";d.submitted_at=new Date().toISOString();
 function fallback(msg){
 st.textContent=msg;
-var t="Name: "+d.name+"\nWork email: "+d.email+"\nCompany: "+d.company+"\nROI estimate: "+d.roi_estimate+"\n\nBiggest manual bottleneck:\n"+d.bottleneck;
-$("fb").href="mailto:"+CONFIG.EMAIL+"?subject="+encodeURIComponent("Project brief from "+d.name)+"&body="+encodeURIComponent(t);
-$("fw").href="https://wa.me/"+CONFIG.WHATSAPP+"?text="+encodeURIComponent("Hi SanadStack, here is my project brief:\n\n"+t);
+var t2=t("brief.fbName")+" "+d.name+"\n"+t("brief.fbEmail")+" "+d.email+"\n"+t("brief.fbCompany")+" "+d.company+"\n"+t("brief.fbRoi")+" "+d.roi_estimate+"\n\n"+t("brief.fbBottleneck")+"\n"+d.bottleneck;
+$("fb").href="mailto:"+CONFIG.EMAIL+"?subject="+encodeURIComponent(t("brief.fbSubject")+d.name)+"&body="+encodeURIComponent(t2);
+$("fw").href="https://wa.me/"+CONFIG.WHATSAPP+"?text="+encodeURIComponent(t("brief.waIntro")+t2);
 $("fb").hidden=false;$("fw").hidden=false;
 }
 var run=isSet(LEAD_WEBHOOK_URL)?post(LEAD_WEBHOOK_URL,d,10000).then(function(){
 bf.reset();$("roi").value=d.roi_estimate;
-st.textContent="Thank you. We received your brief and will reply by email soon.";
-},function(){fallback("We could not send your brief automatically. Please send it directly:")}):Promise.resolve(fallback("Thanks! Our inquiry form is being connected, so please send your brief directly with one click:"));
-run.then(function(){btn.disabled=false;btn.textContent="Send brief"});
+st.textContent=t("brief.ok");
+},function(){fallback(t("brief.fail"))}):Promise.resolve(fallback(t("brief.notconnected")));
+run.then(function(){btn.disabled=false;btn.textContent=t("brief.send")});
 });
 
+/* ---------- chat ---------- */
 function uid(){return (window.crypto&&crypto.randomUUID)?crypto.randomUUID():"s-"+Date.now().toString(36)+Math.random().toString(36).slice(2,10)}
 var sid;try{sid=localStorage.getItem("sanadstack_session");if(!sid){sid=uid();localStorage.setItem("sanadstack_session",sid)}}catch(x){}
 if(!sid)sid=uid();
@@ -506,29 +835,29 @@ s=s.replace(/`([^`]+)`/g,"<code>$1</code>");
 s=s.replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>");
 s=s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>');
 return s}
-function md(t){var out=[],list=false;
-t.split(/\n/).forEach(function(l){var m=l.match(/^\s*[-*]\s+(.*)/);
+function md(tx){var out=[],list=false;
+tx.split(/\n/).forEach(function(l){var m=l.match(/^\s*[-*]\s+(.*)/);
 if(m){if(!list){out.push("<ul>");list=true}out.push("<li>"+inl(m[1])+"</li>")}
 else{if(list){out.push("</ul>");list=false}if(l.trim())out.push("<p>"+inl(l)+"</p>")}});
 if(list)out.push("</ul>");return out.join("")}
 var ms=$("ai-m"),chips=$("chips"),panel=$("ai"),tg=$("ai-t"),busy=false,noted=false;
 function add(cls,html){var d=document.createElement("div");d.className="msg "+cls;d.innerHTML=html;ms.appendChild(d);ms.scrollTop=ms.scrollHeight;return d}
 function say(text,cta,note){var h=md(text);if(note)h+='<p class="note">'+esc(note)+'</p>';
-if(cta)h+='<a class="cta-chat" href="'+CONFIG.BOOK_URL+'" target="_blank" rel="noopener">Book a free 30-min audit</a>';add("bot",h)}
+if(cta)h+='<a class="cta-chat" href="'+CONFIG.BOOK_URL+'" target="_blank" rel="noopener">'+esc(t("chat.cta"))+'</a>';add("bot",h)}
 function local(q){var s=q.toLowerCase();
-if(/cost|price|pricing|budget|how much|quote/.test(s))return "There is no single price, because it depends on scope. The first call is free, the readiness audit is a fixed fee, and builds are scoped from the audit results, so you know the cost and payback before committing.";
-if(/odoo|erp/.test(s))return "Yes, Odoo is one of the systems we integrate with, along with n8n, PostgreSQL and WhatsApp Business.\n\n- We connect it to your CRM, email and WhatsApp flows\n- The audit confirms the right approach for your setup";
-if(/audit|week/.test(s))return "The readiness audit takes 1–2 weeks at a fixed fee:\n\n- **Map** your current workflows\n- **Model** the ROI of automating them\n- **Blueprint** the technical solution\n\nThe fee is credited toward your build.";
-return "Happy to help. I can answer questions about our services, the audit and the tools we integrate with. For anything specific to your business, the quickest way is a free 30-minute audit call.";}
-function send(text){text=text.trim();if(!text||busy)return;busy=true;chips.hidden=true;
+if(/(cost|price|pricing|budget|how much|quote|سعر|تكلفة|ميزانية|بكم|تكلّف|تكلف)/.test(s))return t("a.cost");
+if(/(odoo|erp|أودو|اودو)/.test(s))return t("a.odoo");
+if(/(audit|week|تدقيق|أسبوع|اسبوع|جاهزية)/.test(s))return t("a.audit");
+return t("a.def");}
+function send(text){text=text.trim();if(!text||busy)return;busy=true;chips.hidden=true;userSent=true;
 add("me",esc(text));$("ai-i").value="";
-var ty=add("bot",'<span class="typing" aria-label="Typing"><span></span><span></span><span></span></span>');
-var cta=/price|pricing|cost|budget|how much|quote|timeline|how long|week|duration/i.test(text);
+var ty=add("bot",'<span class="typing" aria-label="'+esc(t("chat.typing"))+'"><span></span><span></span><span></span></span>');
+var cta=/price|pricing|cost|budget|how much|quote|timeline|how long|week|duration|سعر|تكلفة|تكلف|تكلّف|ميزانية|بكم|مدة|أسبوع|اسبوع/i.test(text);
 var live=isSet(CHAT_WEBHOOK_URL);
 (live?post(CHAT_WEBHOOK_URL,{session_id:sid,message:text},20000).then(function(r){
-var t=r&&r.reply;if(!t)throw new Error("empty");return {t:t,n:""}
+var x=r&&r.reply;if(!x)throw new Error("empty");return {t:x,n:""}
 }):Promise.reject()).catch(function(){return new Promise(function(res){setTimeout(function(){
-var n=noted?"":(live?"Could not reach the live assistant, so this is a built-in answer.":"Built-in answer: the live assistant is not connected yet.");noted=true;res({t:local(text),n:n})},700)})})
+var n=noted?"":(live?t("chat.noteLive"):t("chat.noteOff"));noted=true;res({t:local(text),n:n})},700)})})
 .then(function(r){ty.remove();say(r.t,cta,r.n);busy=false});
 }
 function openAI(o){panel.hidden=!o;tg.setAttribute("aria-expanded",o?"true":"false");if(o)$("ai-i").focus()}
@@ -537,15 +866,20 @@ $("ai-x").addEventListener("click",function(){openAI(false);tg.focus()});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!panel.hidden)openAI(false)});
 $("ai-f").addEventListener("submit",function(e){e.preventDefault();send($("ai-i").value)});
 chips.querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){send(b.textContent)})});
-say("Hi, I’m the SanadStack AI assistant. Ask me about our services, the audit, or the tools we integrate with.");
+say(t("chat.greeting"));
 
+/* ---------- theme ---------- */
+function applyTheme(tm){root.setAttribute("data-theme",tm);var b=$("theme");b.setAttribute("aria-label",tm==="dark"?t("theme.toLight"):t("theme.toDark"));b.setAttribute("aria-pressed",tm==="light"?"true":"false")}
+applyTheme(root.getAttribute("data-theme")==="light"?"light":"dark");
+$("theme").addEventListener("click",function(){var n=root.getAttribute("data-theme")==="dark"?"light":"dark";root.classList.add("tt");applyTheme(n);try{localStorage.setItem("sanadstack_theme",n)}catch(e){}setTimeout(function(){root.classList.remove("tt")},350)});
+
+$("lang").addEventListener("click",function(){setLang(LANG==="ar"?"en":"ar")});
+
+/* ---------- boot language ---------- */
+captureEN();
+var saved="en";try{saved=localStorage.getItem("sanadstack_lang")==="ar"?"ar":"en"}catch(e){}
 if(CONFIG.LINKEDIN_URL){$("li").href=CONFIG.LINKEDIN_URL;$("li").hidden=false}
-})();
-(function(){
-var root=document.documentElement,b=document.getElementById("theme");
-function apply(t){root.setAttribute("data-theme",t);b.setAttribute("aria-label",t==="dark"?"Switch to light mode":"Switch to dark mode");b.setAttribute("aria-pressed",t==="light"?"true":"false")}
-apply(root.getAttribute("data-theme")==="light"?"light":"dark");
-b.addEventListener("click",function(){var n=root.getAttribute("data-theme")==="dark"?"light":"dark";root.classList.add("tt");apply(n);try{localStorage.setItem("sanadstack_theme",n)}catch(e){}setTimeout(function(){root.classList.remove("tt")},350)});
+setLang(saved);
 })();
 </script>
 </body>
