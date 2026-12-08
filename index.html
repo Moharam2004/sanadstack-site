@@ -188,7 +188,19 @@ section{padding:64px 0}.final{padding:28px}
 [data-theme="dark"] .ico-moon,[data-theme="light"] .ico-sun{display:none}
 :root[data-theme="light"]{--bg:#FFFFFF;--surface:#F1F5F9;--card:#FFFFFF;--line:#E2E8F0;--text:#090D16;--muted:#475569;--accent:#047857;--accent-h:#065F46;--cyan:#0E7490;--accent-ink:#FFFFFF;--logo-main:#090D16;--grid:rgba(148,163,184,.28);--glow:rgba(16,185,129,.12);color-scheme:light}
 html.tt *,html.tt *::before,html.tt *::after{transition:background-color .3s,color .3s,border-color .3s,fill .3s,stroke .3s!important}
-@media(max-width:640px){footer{padding-bottom:92px}footer .legal{padding-bottom:8px}}</style>
+@media(max-width:640px){footer{padding-bottom:92px}footer .legal{padding-bottom:8px}}
+#brief{max-width:600px}
+#brief .bl{color:var(--muted);font-size:14.5px;line-height:1.55;margin:0 0 18px}
+#brief .f2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+@media(max-width:520px){#brief .f2{grid-template-columns:1fr}}
+#brief label.f{font:600 11.5px var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+#brief .f input,#brief .f textarea{margin-top:7px;padding:12px 14px;border-radius:10px;background:rgba(127,127,127,.05);font-size:15px;transition:border-color .15s,box-shadow .15s}
+#brief .f input::placeholder,#brief .f textarea::placeholder{color:var(--muted);opacity:.65}
+#brief .f input:focus,#brief .f textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(16,185,129,.16)}
+#brief textarea{resize:vertical;min-height:104px;line-height:1.5}
+#brief .btn{width:100%;margin-top:4px;padding:14px 22px;border-radius:10px}
+#brief .after{color:var(--muted);font-size:12.5px;margin:10px 0 0;text-align:center}
+</style>
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -387,15 +399,19 @@ src="https://www.facebook.com/tr?id=1886843482472638&ev=PageView&noscript=1"
 
 <dialog id="brief" aria-labelledby="bt"><button class="x" type="button" data-close aria-label="Close">&times;</button>
 <h2 id="bt">Send a project brief</h2>
+<p class="bl">Tell me where the manual work is. I'll reply within one working day with what I would automate first.</p>
 <form id="bf">
 <p id="roiline"></p>
 <input type="hidden" name="roi_estimate" id="roi">
-<label class="f">Name<input name="name" required autocomplete="name"></label>
-<label class="f">Work email<input name="email" type="email" required autocomplete="email"></label>
-<label class="f">Company<input name="company" autocomplete="organization"></label>
-<label class="f">Biggest manual bottleneck<textarea name="bottleneck" rows="4" required></textarea></label>
+<div class="f2">
+<label class="f">Name<input name="name" required autocomplete="name" placeholder="Ahmed Hassan"></label>
+<label class="f">Work email<input name="email" type="email" required autocomplete="email" placeholder="you@company.com"></label>
+</div>
+<label class="f">Company<input name="company" autocomplete="organization" placeholder="Company or team (optional)"></label>
+<label class="f">Biggest manual bottleneck<textarea name="bottleneck" rows="4" required placeholder="e.g. We read about 200 supplier emails a day and retype the orders into the ERP by hand."></textarea></label>
 <button class="btn" type="submit" id="bs">Send brief</button>
 <p id="bn" style="margin-top:12px" aria-live="polite"></p>
+<p class="after">Only used to reply to you. No list, no spam.</p>
 <div style="display:flex;flex-wrap:wrap;gap:6px 18px"><a id="fw" href="#" target="_blank" rel="noopener" hidden style="color:var(--accent);font-size:15px">Send on WhatsApp &rarr;</a><a id="fb" href="#" target="_blank" rel="noopener" hidden style="color:var(--accent);font-size:15px">Send by email &rarr;</a></div>
 </form></dialog>
 
