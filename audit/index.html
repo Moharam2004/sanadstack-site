@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تشخيص أتمتة العمليات — SanadStack</title>
+<meta name="description" content="تشخيص سريع لأتمتة العمليات وبناء خارطة الطريق التقنية لشركتك، من SanadStack.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090D16;--card:#111827;--line:#1E293B;--text:#F8FAFC;--muted:#94A3B8;--accent:#10B981;--accent-ink:#03140E}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--text);font-family:"IBM Plex Sans Arabic",system-ui,"Segoe UI",Tahoma,sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}
+html[lang=en] body{font-family:"Inter",system-ui,"Segoe UI",Tahoma,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:30px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mark{width:34px;height:34px;border-radius:9px;background:rgba(16,185,129,.12);border:1px solid rgba(16,185,129,.45);display:grid;place-items:center;font-weight:700;font-size:15px;color:var(--accent)}
+.wm{font-weight:700;font-size:19px;color:var(--text);letter-spacing:-.2px}
+.wm b{color:var(--accent)}
+.back{font-size:14px;color:var(--muted);text-decoration:none}
+.back:hover{color:var(--text)}
+.nav{display:flex;align-items:center;gap:14px}
+.lang{border:1px solid var(--line);background:rgba(127,127,127,.05);color:var(--muted);font:600 12.5px/1 "Inter",sans-serif;padding:8px 11px;border-radius:8px;cursor:pointer;letter-spacing:.03em}
+.lang:hover{color:var(--text);border-color:var(--accent)}
+h1{font-size:30px;line-height:1.35;margin:0 0 12px;font-weight:700}
+.sub{color:var(--muted);font-size:16px;margin:0 0 14px;max-width:62ch}
+.meta{display:inline-flex;gap:8px;align-items:center;color:var(--muted);font-size:13.5px;background:rgba(148,163,184,.08);border:1px solid var(--line);padding:6px 12px;border-radius:999px;margin-bottom:24px}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--accent)}
+form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.q{margin-bottom:22px}
+.q:last-of-type{margin-bottom:8px}
+.lb{display:block;font-size:14.5px;font-weight:600;margin-bottom:9px}
+.req{color:var(--accent);margin-inline-start:3px}
+.hint{color:var(--muted);font-size:12.5px;font-weight:400;display:block;margin:6px 0 0}
+input[type=text],input[type=email],input[type=tel],textarea{width:100%;padding:13px 15px;border-radius:11px;border:1px solid var(--line);background:rgba(127,127,127,.05);color:var(--text);font:inherit;font-size:15px;transition:border-color .15s,box-shadow .15s}
+input::placeholder,textarea::placeholder{color:var(--muted);opacity:.6}
+input:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(16,185,129,.16)}
+textarea{resize:vertical;min-height:96px;line-height:1.6}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-block;padding:10px 15px;border-radius:999px;border:1px solid var(--line);background:rgba(127,127,127,.04);color:var(--muted);font-size:14px;cursor:pointer;transition:.15s;line-height:1.4}
+.chip input:checked+span{border-color:var(--accent);background:rgba(16,185,129,.14);color:var(--text)}
+.chip input:focus-visible+span{box-shadow:0 0 0 3px rgba(16,185,129,.2)}
+.btn{width:100%;margin-top:6px;padding:15px 22px;border-radius:12px;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);font:700 16px/1.2 "IBM Plex Sans Arabic";cursor:pointer;transition:filter .15s}
+.btn:hover{filter:brightness(1.06)}
+.btn[disabled]{opacity:.65;cursor:default}
+.after{color:var(--muted);font-size:12.5px;text-align:center;margin:12px 0 0}
+.err{color:#FCA5A5;font-size:13px;margin-top:10px;text-align:center;display:none}
+.done{display:none;background:var(--card);border:1px solid rgba(16,185,129,.4);border-radius:18px;padding:34px 26px;text-align:center}
+.done h2{font-size:24px;margin:0 0 10px}
+.done p{color:var(--muted);margin:0 auto 18px;max-width:46ch}
+.tick{width:54px;height:54px;border-radius:50%;background:rgba(16,185,129,.14);border:1px solid rgba(16,185,129,.5);display:grid;place-items:center;margin:0 auto 18px;font-size:26px;color:var(--accent)}
+.wa{display:inline-block;padding:12px 20px;border-radius:10px;border:1px solid var(--line);color:var(--text);text-decoration:none;font-size:15px}
+.wa:hover{border-color:var(--accent);color:var(--accent)}
+.book{display:block;width:100%;max-width:320px;margin:0 auto 14px;padding:15px 22px;border-radius:12px;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);text-decoration:none;text-align:center;font:700 16px/1.2 "IBM Plex Sans Arabic",system-ui,sans-serif;transition:filter .15s}
+.book:hover{filter:brightness(1.06)}
+.book:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(16,185,129,.28)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="/"><div class="mark">S</div><div class="wm">Sanad<b>Stack</b></div></a>
+    <div class="nav">
+      <a class="back" href="/" data-i18n="back">رجوع للموقع</a>
+      <button class="lang" id="lang" type="button" aria-label="Switch language">EN</button>
+    </div>
+  </div>
+
+  <h1 data-i18n="h1">تشخيص أتمتة العمليات وبناء خارطة الطريق التقنية</h1>
+  <p class="sub" data-i18n="sub">خطوة سريعة قبل مكالمة الاستشارة: إجاباتك تساعدنا في تحليل سير العمل الحالي لشركتك، عشان نجهز لك مقترحاً تقنياً مخصصاً يوضح العمليات القابلة للأتمتة فوراً والعائد المتوقع منها خلال أول ٣٠ يوم.</p>
+  <div class="meta"><span class="dot"></span> <span data-i18n="meta">٩ أسئلة · دقيقتين</span></div>
+
+  <form id="f" method="POST" target="sink"
+        action="https://docs.google.com/forms/d/e/1FAIpQLSdSUROEE6W1FC_PUpEGwcYkY9LXvV_ao8a4tY1GCDioqaBw4w/formResponse">
+
+    <div class="q row">
+      <div>
+        <label class="lb" for="name" data-i18n="q1">الاسم بالكامل<span class="req">*</span></label>
+        <input id="name" name="entry.835054434" type="text" required data-i18n-ph="ph1" placeholder="محمد محرم">
+      </div>
+      <div>
+        <label class="lb" for="email" data-i18n="q2">البريد الإلكتروني الرسمي للعمل<span class="req">*</span></label>
+        <input id="email" name="entry.1084956319" type="email" required placeholder="you@company.com">
+      </div>
+    </div>
+
+    <div class="q row">
+      <div>
+        <label class="lb" for="phone" data-i18n="q3">رقم الواتساب / الهاتف للتواصل (مع كود الدولة)<span class="req">*</span></label>
+        <input id="phone" name="entry.1492312068" type="tel" required placeholder="+20 1XX XXX XXXX">
+      </div>
+      <div>
+        <label class="lb" for="company" data-i18n="q4">اسم الشركة ورابط الموقع (أو حسابات التواصل)<span class="req">*</span></label>
+        <input id="company" name="entry.1837293754" type="text" required data-i18n-ph="ph4" placeholder="اسم الشركة و رابط الموقع">
+      </div>
+    </div>
+
+    <div class="q">
+      <span class="lb" data-i18n="q5">ما هو دورك في الشركة؟<span class="req">*</span></span>
+      <div class="chips">
+        <label class="chip"><input type="radio" name="entry.687656553" value="المؤسس / المدير التنفيذي (Founder / CEO)" required><span data-i18n="r1">المؤسس / المدير التنفيذي</span></label>
+        <label class="chip"><input type="radio" name="entry.687656553" value="مدير العمليات (COO / Operations Manager)"><span data-i18n="r2">مدير العمليات</span></label>
+        <label class="chip"><input type="radio" name="entry.687656553" value="مدير المبيعات أو التسويق (Sales / Marketing Lead)"><span data-i18n="r3">مدير المبيعات أو التسويق</span></label>
+        <label class="chip"><input type="radio" name="entry.687656553" value="مدير تقني / تطوير أعمال (CTO / Business Dev)"><span data-i18n="r4">مدير تقني / تطوير أعمال</span></label>
+      </div>
+    </div>
+
+    <div class="q">
+      <span class="lb" data-i18n="q6">ما هو التحدي التشغيلي الأهم الذي تريد حله أولاً؟<span class="req">*</span></span>
+      <div class="chips" id="ch">
+        <label class="chip"><input type="checkbox" name="entry.690360087" value="تأخر الرد على استفسارات العملاء وضياع الفرص البيعية (WhatsApp / Social)."><span data-i18n="c1">تأخر الرد على العملاء وضياع فرص بيع</span></label>
+        <label class="chip"><input type="checkbox" name="entry.690360087" value="نقل البيانات وتكرار الإدخال يدوياً بين الإعلانات، الإكسل، والأنظمة."><span data-i18n="c2">نقل بيانات وإدخال يدوي متكرر</span></label>
+        <label class="chip"><input type="checkbox" name="entry.690360087" value="صعوبة متابعة الصفقات وفريق المبيعات (عدم وجود CRM منظم)."><span data-i18n="c3">متابعة الصفقات بدون CRM منظم</span></label>
+        <label class="chip"><input type="checkbox" name="entry.690360087" value="عدم ربط المتجر الإلكتروني بأنظمة الشحن، الفواتير، أو المخزون"><span data-i18n="c4">المتجر مش مربوط بالشحن والفواتير والمخزون</span></label>
+        <label class="chip"><input type="checkbox" name="entry.690360087" value="حاجة لبناء مساعد ذكاء اصطناعي (AI Agent / RAG) مدرب على بيانات الشركة"><span data-i18n="c5">مساعد ذكاء اصطناعي مدرّب على بيانات الشركة</span></label>
+      </div>
+    </div>
+
+    <div class="q">
+      <label class="lb" for="tools" data-i18n="q7">ما الأدوات أو الأنظمة التي يعتمد عليها فريقك حالياً؟</label>
+      <input id="tools" name="entry.763505799" type="text" placeholder="Google Sheets، WhatsApp، Shopify، Odoo، HubSpot…">
+      <span class="hint" data-i18n="hint7">مثال: Google Sheets، WhatsApp، Shopify، WooCommerce، Odoo، HubSpot، أو أنظمة مخصصة.</span>
+    </div>
+
+    <div class="q">
+      <span class="lb" data-i18n="q8">ما هو الإطار الزمني المستهدف لبدء التنفيذ؟<span class="req">*</span></span>
+      <div class="chips">
+        <label class="chip"><input type="radio" name="entry.602235300" value="عاجل — نرغب في البدء فوراً (خلال أسبوع)" required><span data-i18n="t1">عاجل — خلال أسبوع</span></label>
+        <label class="chip"><input type="radio" name="entry.602235300" value="قريباً — خلال هذا الشهر."><span data-i18n="t2">خلال هذا الشهر</span></label>
+        <label class="chip"><input type="radio" name="entry.602235300" value="مرحلة التخطيط — نستكشف الحلول المتاحة للربع القادم"><span data-i18n="t3">مرحلة التخطيط — الربع القادم</span></label>
+      </div>
+    </div>
+
+    <div class="q">
+      <span class="lb" data-i18n="q9">الميزانية التقديرية المرصودة لأتمتة وتطوير عمليات الشركة<span class="req">*</span></span>
+      <div class="chips">
+        <label class="chip"><input type="radio" name="entry.1417402185" value="500$ – 1,000$ (أتمتة مسار عمل محدد / MVP)." required><span><span dir="ltr">$500 – $1,000</span> · <span data-i18n="b1">مسار عمل واحد</span></span></label>
+        <label class="chip"><input type="radio" name="entry.1417402185" value="1,000$ – 2,500$ (نظام أتمتة متكامل وربط عدة منصات)."><span><span dir="ltr">$1,000 – $2,500</span> · <span data-i18n="b2">نظام متكامل</span></span></label>
+        <label class="chip"><input type="radio" name="entry.1417402185" value="أكثر من 2,500$ (بناء بنية تحتية كاملة للذكاء الاصطناعي والأتمتة)."><span><span dir="ltr">+$2,500</span> · <span data-i18n="b3">بنية كاملة</span></span></label>
+        <label class="chip"><input type="radio" name="entry.1417402185" value="نحتاج لتحديد التكلفة بناءً على تقييم الجلسة."><span data-i18n="b4">نحددها بعد الجلسة</span></label>
+      </div>
+    </div>
+
+    <button class="btn" type="submit" id="btn" data-i18n="btn">ابعت التشخيص</button>
+    <p class="err" id="err" data-i18n="err">اختار إجابة واحدة على الأقل في سؤال التحديات.</p>
+    <p class="after" data-i18n="after">بياناتك بتوصل SanadStack بس، ومش بنشاركها مع حد.</p>
+  </form>
+
+  <div class="done" id="done">
+    <div class="tick">✓</div>
+    <h2 data-i18n="dt">وصلنا تشخيصك</h2>
+    <p data-i18n="dp">شكراً. هنراجع إجاباتك ونبعتلك مقترح مبدئي على الإيميل خلال ٢٤ ساعة.</p>
+    <a class="book" href="https://cal.com/sanad-stack-6lkfny/30min" target="_blank" rel="noopener" data-i18n="dbook">احجز مكالمة ٣٠ دقيقة</a>
+    <a class="wa" href="https://wa.me/201211135075" target="_blank" rel="noopener" data-i18n="dwa">تحب تكلمنا على واتساب؟</a>
+  </div>
+
+  <iframe name="sink" id="sink" title="" style="display:none;width:0;height:0;border:0" tabindex="-1" aria-hidden="true"></iframe>
+</div>
+<script>
+(function(){
+  var T={
+    ar:{back:"رجوع للموقع",h1:"تشخيص أتمتة العمليات وبناء خارطة الطريق التقنية",
+      sub:"خطوة سريعة قبل مكالمة الاستشارة: إجاباتك تساعدنا في تحليل سير العمل الحالي لشركتك، عشان نجهز لك مقترحاً تقنياً مخصصاً يوضح العمليات القابلة للأتمتة فوراً والعائد المتوقع منها خلال أول ٣٠ يوم.",
+      meta:"٩ أسئلة · دقيقتين",
+      q1:'الاسم بالكامل<span class="req">*</span>', ph1:"محمد محرم",
+      q2:'البريد الإلكتروني الرسمي للعمل<span class="req">*</span>',
+      q3:'رقم الواتساب / الهاتف للتواصل (مع كود الدولة)<span class="req">*</span>',
+      q4:'اسم الشركة ورابط الموقع (أو حسابات التواصل)<span class="req">*</span>', ph4:"اسم الشركة و رابط الموقع",
+      q5:'ما هو دورك في الشركة؟<span class="req">*</span>',
+      r1:"المؤسس / المدير التنفيذي", r2:"مدير العمليات", r3:"مدير المبيعات أو التسويق", r4:"مدير تقني / تطوير أعمال",
+      q6:'ما هو التحدي التشغيلي الأهم الذي تريد حله أولاً؟<span class="req">*</span>',
+      c1:"تأخر الرد على العملاء وضياع فرص بيع", c2:"نقل بيانات وإدخال يدوي متكرر", c3:"متابعة الصفقات بدون CRM منظم",
+      c4:"المتجر مش مربوط بالشحن والفواتير والمخزون", c5:"مساعد ذكاء اصطناعي مدرّب على بيانات الشركة",
+      q7:"ما الأدوات أو الأنظمة التي يعتمد عليها فريقك حالياً؟",
+      hint7:"مثال: Google Sheets، WhatsApp، Shopify، WooCommerce، Odoo، HubSpot، أو أنظمة مخصصة.",
+      q8:'ما هو الإطار الزمني المستهدف لبدء التنفيذ؟<span class="req">*</span>',
+      t1:"عاجل — خلال أسبوع", t2:"خلال هذا الشهر", t3:"مرحلة التخطيط — الربع القادم",
+      q9:'الميزانية التقديرية المرصودة لأتمتة وتطوير عمليات الشركة<span class="req">*</span>',
+      b1:"مسار عمل واحد", b2:"نظام متكامل", b3:"بنية كاملة", b4:"نحددها بعد الجلسة",
+      btn:"ابعت التشخيص", sending:"بنبعت…", err:"اختار إجابة واحدة على الأقل في سؤال التحديات.",
+      after:"بياناتك بتوصل SanadStack بس، ومش بنشاركها مع حد.",
+      dt:"وصلنا تشخيصك", dp:"شكراً. هنراجع إجاباتك ونبعتلك مقترح مبدئي على الإيميل خلال ٢٤ ساعة.", dwa:"تحب تكلمنا على واتساب؟", dbook:"احجز مكالمة ٣٠ دقيقة"},
+    en:{back:"Back to site",h1:"Process Automation Audit & Technical Roadmap",
+      sub:"A quick step before our consultation call. Your answers help us map how your company works today, so we can prepare a tailored technical proposal showing what can be automated now and the return you can expect within the first 30 days.",
+      meta:"9 questions · 2 minutes",
+      q1:'Full name<span class="req">*</span>', ph1:"Mohamed Moharam",
+      q2:'Work email<span class="req">*</span>',
+      q3:'WhatsApp / phone (with country code)<span class="req">*</span>',
+      q4:'Company name and website (or social accounts)<span class="req">*</span>', ph4:"Company name and website",
+      q5:'What is your role in the company?<span class="req">*</span>',
+      r1:"Founder / CEO", r2:"COO / Operations Manager", r3:"Sales / Marketing Lead", r4:"CTO / Business Dev",
+      q6:'What is the most important operational challenge you want to solve first?<span class="req">*</span>',
+      c1:"Slow replies to customers and lost sales", c2:"Manual data entry and copying between systems",
+      c3:"Tracking deals without a proper CRM", c4:"Store not connected to shipping, invoices or stock",
+      c5:"An AI assistant trained on company data",
+      q7:"Which tools or systems does your team rely on today?",
+      hint7:"For example: Google Sheets, WhatsApp, Shopify, WooCommerce, Odoo, HubSpot, or custom systems.",
+      q8:'When do you want to start?<span class="req">*</span>',
+      t1:"Urgent — within a week", t2:"This month", t3:"Planning — next quarter",
+      q9:'Estimated budget for automation and process development<span class="req">*</span>',
+      b1:"one workflow", b2:"full system", b3:"full infrastructure", b4:"decide after the call",
+      btn:"Send my audit", sending:"Sending…", err:"Pick at least one answer for the challenges question.",
+      after:"Your data goes to SanadStack only. We never share it.",
+      dt:"We got your audit", dp:"Thanks. We will review your answers and email you a first proposal within 24 hours.", dwa:"Talk to us on WhatsApp", dbook:"Book the 30-minute call"}
+  };
+  window.SS_T=T;
+  window.ssLang=function(){return document.documentElement.lang==='en'?'en':'ar'};
+  function apply(lang){
+    var d=T[lang]||T.ar;
+    document.documentElement.lang=lang;
+    document.documentElement.dir=(lang==='ar')?'rtl':'ltr';
+    var els=document.querySelectorAll('[data-i18n]');
+    for(var i=0;i<els.length;i++){var k=els[i].getAttribute('data-i18n');if(d[k]!=null)els[i].innerHTML=d[k];}
+    var phs=document.querySelectorAll('[data-i18n-ph]');
+    for(var j=0;j<phs.length;j++){var k2=phs[j].getAttribute('data-i18n-ph');if(d[k2]!=null)phs[j].setAttribute('placeholder',d[k2]);}
+    var b=document.getElementById('lang');
+    b.textContent=(lang==='ar')?'EN':'عربي';
+    b.setAttribute('aria-label',(lang==='ar')?'Switch to English':'التبديل للعربية');
+    var sb=document.getElementById('btn');
+    if(sb && !sb.disabled) sb.textContent=d.btn;
+    try{localStorage.setItem('ss_lang',lang)}catch(e){}
+  }
+  var saved='ar';
+  try{saved=localStorage.getItem('ss_lang')||'ar'}catch(e){}
+  apply(saved);
+  document.getElementById('lang').addEventListener('click',function(){
+    apply(document.documentElement.lang==='ar'?'en':'ar');
+  });
+})();
+</script>
+<script>
+(function(){
+  var f=document.getElementById('f'), sink=document.getElementById('sink'),
+      btn=document.getElementById('btn'), done=document.getElementById('done'),
+      err=document.getElementById('err'), ch=document.getElementById('ch'),
+      sent=false;
+  f.addEventListener('submit', function(e){
+    var picked=ch.querySelectorAll('input:checked').length;
+    if(!picked){ e.preventDefault(); err.style.display='block'; ch.scrollIntoView({block:'center',behavior:'smooth'}); return; }
+    err.style.display='none';
+    btn.disabled=true; btn.textContent=window.SS_T[window.ssLang()].sending;
+    sink.onload=function(){
+      if(sent) return; sent=true;
+      f.style.display='none'; done.style.display='block';
+      window.scrollTo({top:0,behavior:'smooth'});
+    };
+    setTimeout(function(){ if(!sent){ sent=true; f.style.display='none'; done.style.display='block'; window.scrollTo({top:0,behavior:'smooth'}); } }, 6000);
+  });
+})();
+</script>
+</body>
+</html>
